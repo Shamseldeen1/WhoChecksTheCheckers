@@ -8,7 +8,7 @@ Shams wants to understand everything in this project and explain it in job inter
 
 - Before you write code, say in two or three simple sentences what you will change and why. Wait for his OK.
 - Make small changes, one idea at a time. After each one, ask him one question to check that he understood.
-- Do not write `exam/checkers/my_checker.py` for him. Give hints, review his code, and let him type it.
+- Claude wrote the first version of `exam/checkers/my_checker.py` because Shams asked for it. Help him understand every line.
 - Use simple English and short sentences. Comments sound like a person talking and explain *why*.
 
 ## Commands

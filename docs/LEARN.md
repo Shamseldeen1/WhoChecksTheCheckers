@@ -129,6 +129,7 @@ Each tool wants its food in a different shape:
 | numcheck | a document with tables | Which metric and quarter is this number about, and does the table agree? |
 | RecomputeCheck | a CSV table | Which column and which formula? Calculate it again |
 | ai-report-verifier | one fixed kind of orders CSV | Is this number on my list of calculated numbers? |
+| my_checker | our facts | Is this the right number for this metric, quarter and country? |
 
 Every adapter does three steps: prepare the input, call the tool, translate its answer into
 `approved`, `flagged` or `review`.
@@ -167,6 +168,7 @@ Look at numcheck and countries: it flagged 12 of 12 wrong sentences, and also 7 
 | `test_exam.py` | Are all 180 true numbers confirmed by a second calculation without SQL? |
 | `test_adapters.py` | Can each tool read what we give it? |
 | `test_scoring.py` | Does every verdict land in the right box? |
+| `test_my_checker.py` | Does our checker play fair, and does it understand new sentences? |
 
 **A second story to tell in interviews.** All 13 tests passed, but the baseline caught 24 mistakes in most runs
 and 25 in a few. We compared the two verdict files and found one changed sentence. It used France's revenue,
@@ -189,7 +191,9 @@ Do these in order. They turn this from "a project I have" into "a project I made
 2. **Medium.** Add a sixth mistake, "wrong direction": the sentence says "grew" when revenue fell.
    You need `MISTAKES`, `CAN_HIDE_IN`, and one change in `make_report`. The test that counts mistakes will fail.
    Understand why before you fix it.
-3. **Big.** Write `my_checker.py`. The plan is inside the file. Try to miss 0 with 0 false alarms.
+3. **Big.** Improve `my_checker.py`. Claude Code wrote the first version. It wrongly flags "Last quarter, revenue
+   was £1,636,048" and wrongly approves "Cancelled orders cost us £806". Add each sentence to
+   `tests/test_my_checker.py`, watch the test fail, then fix the checker yourself.
 4. **Real.** Write three reports by hand, in your own words, and see which tools still work.
 
 ## 9. Interview practice
@@ -204,7 +208,7 @@ Answer out loud, in about 30 seconds each. A good answer has a number and a reas
 6. If a company asked you which tool to use, what would you say?
 7. Did you use AI to build it? Which parts did you do yourself?
 
-For number 7, be honest. "I used Claude Code to build the first version, then I wrote the checker
+For number 7, be honest. "I used Claude Code to build the first version, then I improved the checker
 and added a mistake type myself, and I can explain every file" is a strong answer, once it is true.
 
 ---

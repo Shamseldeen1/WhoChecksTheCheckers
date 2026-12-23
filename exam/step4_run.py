@@ -4,7 +4,7 @@ from itertools import groupby
 
 from exam import step2_facts as facts
 from exam import step3_reports as reports
-from exam.checkers import number_search, numcheck, recomputecheck, report_verifier
+from exam.checkers import my_checker, number_search, numcheck, recomputecheck, report_verifier
 from exam.config import DATA, RESULTS
 
 CHECKERS = {
@@ -12,6 +12,7 @@ CHECKERS = {
     "numcheck": numcheck,
     "RecomputeCheck": recomputecheck,
     "ai-report-verifier": report_verifier,
+    "my_checker (this project)": my_checker,
 }
 
 

@@ -559,3 +559,183 @@ ai-report-verifier,R20,6,varied,units,,approved,"Units sold reached 22,204 in Q3
 ai-report-verifier,R20,7,varied,avg_order_value,,approved,"On average, an order was worth £1,000.02 in Q3 2011.","1,000.02",matches a calculated number
 ai-report-verifier,R20,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 4 cancelled orders.",4,matches a calculated number
 ai-report-verifier,R20,11,varied,country_revenue,wrong_group,approved,"In Q3 2011, revenue from Norway amounted to £12,768.","11,595",matches a calculated number
+my_checker (this project),R01,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £1,786,126.","1,786,126","revenue in Q2 2011 is 1,786,126.15"
+my_checker (this project),R01,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £1,636,048.","1,636,048","revenue in Q1 2011 is 1,636,048.29"
+my_checker (this project),R01,5,plain,orders,double_counting,flagged,"Customers placed 93,473 orders in Q2 2011.","4,124","orders in Q2 2011 is 4,124.00, not 93,473"
+my_checker (this project),R01,6,plain,units,,approved,"A total of 927,123 units were sold in Q2 2011.","927,123","units in Q2 2011 is 927,123.00"
+my_checker (this project),R01,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £433.11.,433.11,avg_order_value in Q2 2011 is 433.11
+my_checker (this project),R01,8,plain,cancelled_orders,wrong_period,flagged,709 orders were cancelled in Q2 2011.,806,"cancelled_orders in Q2 2011 is 806.00, not 709"
+my_checker (this project),R01,9,plain,revenue_growth,,approved,Revenue grew by 9.2% compared with Q1 2011.,9.2,the change in percent is 9.17
+my_checker (this project),R01,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 1.2 percentage points compared with Q1 2011.,1.2 percentage points,the change in percentage points is 1.24
+my_checker (this project),R01,11,plain,country_revenue,wrong_group,flagged,"Channel Islands brought in £50,438 of revenue in Q2 2011.","3,560","revenue of Channel Islands in Q2 2011 is 3,560.27, not 50,438"
+my_checker (this project),R02,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £1,786,126.","1,786,126","revenue in Q2 2011 is 1,786,126.15"
+my_checker (this project),R02,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £1,636,048.","1,636,048","revenue in Q1 2011 is 1,636,048.29"
+my_checker (this project),R02,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 93,473.","4,124","orders in Q2 2011 is 4,124.00, not 93,473"
+my_checker (this project),R02,6,varied,units,,approved,"Units sold reached 927,123 in Q2 2011.","927,123","units in Q2 2011 is 927,123.00"
+my_checker (this project),R02,7,varied,avg_order_value,,approved,"On average, an order was worth £433.11 in Q2 2011.",433.11,avg_order_value in Q2 2011 is 433.11
+my_checker (this project),R02,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 806 cancelled orders.",806,cancelled_orders in Q2 2011 is 806.00
+my_checker (this project),R02,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was up 9.2%.",9.2,the change in percent is 9.17
+my_checker (this project),R02,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q1 2011, the share of orders cancelled went down by 1.2 percent.",1.2 percentage points,"the change in percent is 7.05, not 1.2"
+my_checker (this project),R02,11,varied,country_revenue,wrong_group,flagged,"In Q2 2011, revenue from United Kingdom amounted to £3,560.","1,732,128","revenue of United Kingdom in Q2 2011 is 1,732,128.05, not 3,560"
+my_checker (this project),R03,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £2,852,814.","2,201,958","revenue in Q3 2011 is 2,201,957.96, not 2,852,814"
+my_checker (this project),R03,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £1,786,126.","1,786,126","revenue in Q2 2011 is 1,786,126.15"
+my_checker (this project),R03,5,plain,orders,,approved,"Customers placed 4,282 orders in Q3 2011.","4,282","orders in Q3 2011 is 4,282.00"
+my_checker (this project),R03,6,plain,units,wrong_period,flagged,"A total of 927,123 units were sold in Q3 2011.","1,200,212","units in Q3 2011 is 1,200,212.00, not 927,123"
+my_checker (this project),R03,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £514.24.,514.24,avg_order_value in Q3 2011 is 514.24
+my_checker (this project),R03,8,plain,cancelled_orders,,approved,800 orders were cancelled in Q3 2011.,800,cancelled_orders in Q3 2011 is 800.00
+my_checker (this project),R03,9,plain,revenue_growth,,approved,Revenue grew by 23.3% compared with Q2 2011.,23.3,the change in percent is 23.28
+my_checker (this project),R03,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 0.6 percentage points compared with Q2 2011.,0.6 percentage points,the change in percentage points is 0.61
+my_checker (this project),R03,11,plain,country_revenue,wrong_group,flagged,"United Kingdom brought in £6,211 of revenue in Q3 2011.","2,091,741","revenue of United Kingdom in Q3 2011 is 2,091,740.58, not 6,211"
+my_checker (this project),R04,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £2,201,958.","2,201,958","revenue in Q3 2011 is 2,201,957.96"
+my_checker (this project),R04,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £1,786,126.","1,786,126","revenue in Q2 2011 is 1,786,126.15"
+my_checker (this project),R04,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 112,269.","4,282","orders in Q3 2011 is 4,282.00, not 112,269"
+my_checker (this project),R04,6,varied,units,wrong_period,flagged,"Units sold reached 927,123 in Q3 2011.","1,200,212","units in Q3 2011 is 1,200,212.00, not 927,123"
+my_checker (this project),R04,7,varied,avg_order_value,,approved,"On average, an order was worth £514.24 in Q3 2011.",514.24,avg_order_value in Q3 2011 is 514.24
+my_checker (this project),R04,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 800 cancelled orders.",800,cancelled_orders in Q3 2011 is 800.00
+my_checker (this project),R04,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 23.3%.",23.3,the change in percent is 23.28
+my_checker (this project),R04,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q2 2011, the share of orders cancelled went down by 0.6 percent.",0.6 percentage points,"the change in percent is 3.71, not 0.6"
+my_checker (this project),R04,11,varied,country_revenue,,approved,"In Q3 2011, revenue from EIRE amounted to £104,007.","104,007","revenue of EIRE in Q3 2011 is 104,006.75"
+my_checker (this project),R05,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £66,818.","66,818","revenue in Q2 2011 is 66,817.90"
+my_checker (this project),R05,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £51,837.","51,837","revenue in Q1 2011 is 51,837.44"
+my_checker (this project),R05,5,plain,orders,,approved,Customers placed 104 orders in Q2 2011.,104,orders in Q2 2011 is 104.00
+my_checker (this project),R05,6,plain,units,,approved,"A total of 34,081 units were sold in Q2 2011.","34,081","units in Q2 2011 is 34,081.00"
+my_checker (this project),R05,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £642.48.,642.48,avg_order_value in Q2 2011 is 642.48
+my_checker (this project),R05,8,plain,cancelled_orders,,approved,33 orders were cancelled in Q2 2011.,33,cancelled_orders in Q2 2011 is 33.00
+my_checker (this project),R05,9,plain,revenue_growth,made_up,flagged,Revenue grew by 21.0% compared with Q1 2011.,28.9,"the change in percent is 28.90, not 21.0"
+my_checker (this project),R05,10,plain,cancel_rate_change,percent_vs_points,flagged,The cancellation rate fell by 0.7 percent compared with Q1 2011.,0.7 percentage points,"the change in percent is 2.90, not 0.7"
+my_checker (this project),R05,11,plain,country_revenue,wrong_group,flagged,"Austria brought in £13,591 of revenue in Q2 2011.","1,930","revenue of Austria in Q2 2011 is 1,930.21, not 13,591"
+my_checker (this project),R06,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £66,818.","66,818","revenue in Q2 2011 is 66,817.90"
+my_checker (this project),R06,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £51,837.","51,837","revenue in Q1 2011 is 51,837.44"
+my_checker (this project),R06,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 2,285.",104,"orders in Q2 2011 is 104.00, not 2,285"
+my_checker (this project),R06,6,varied,units,wrong_period,flagged,"Units sold reached 27,447 in Q2 2011.","34,081","units in Q2 2011 is 34,081.00, not 27,447"
+my_checker (this project),R06,7,varied,avg_order_value,,approved,"On average, an order was worth £642.48 in Q2 2011.",642.48,avg_order_value in Q2 2011 is 642.48
+my_checker (this project),R06,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 33 cancelled orders.",33,cancelled_orders in Q2 2011 is 33.00
+my_checker (this project),R06,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was up 28.9%.",28.9,the change in percent is 28.90
+my_checker (this project),R06,10,varied,cancel_rate_change,,approved,"Compared with Q1 2011, the share of orders cancelled went down by 0.7 percentage points.",0.7 percentage points,the change in percentage points is 0.72
+my_checker (this project),R06,11,varied,country_revenue,made_up,flagged,"In Q2 2011, revenue from Austria amounted to £2,453.","1,930","revenue of Austria in Q2 2011 is 1,930.21, not 2,453"
+my_checker (this project),R07,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £58,468.","73,695","revenue in Q3 2011 is 73,694.76, not 58,468"
+my_checker (this project),R07,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £66,818.","66,818","revenue in Q2 2011 is 66,817.90"
+my_checker (this project),R07,5,plain,orders,double_counting,flagged,"Customers placed 3,098 orders in Q3 2011.",133,"orders in Q3 2011 is 133.00, not 3,098"
+my_checker (this project),R07,6,plain,units,,approved,"A total of 40,331 units were sold in Q3 2011.","40,331","units in Q3 2011 is 40,331.00"
+my_checker (this project),R07,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £554.10.,554.10,avg_order_value in Q3 2011 is 554.10
+my_checker (this project),R07,8,plain,cancelled_orders,,approved,46 orders were cancelled in Q3 2011.,46,cancelled_orders in Q3 2011 is 46.00
+my_checker (this project),R07,9,plain,revenue_growth,,approved,Revenue grew by 10.3% compared with Q2 2011.,10.3,the change in percent is 10.29
+my_checker (this project),R07,10,plain,cancel_rate_change,,approved,The cancellation rate rose by 1.6 percentage points compared with Q2 2011.,1.6 percentage points,the change in percentage points is 1.61
+my_checker (this project),R07,11,plain,country_revenue,wrong_group,flagged,"Switzerland brought in £2,708 of revenue in Q3 2011.","17,246","revenue of Switzerland in Q3 2011 is 17,245.51, not 2,708"
+my_checker (this project),R08,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £73,695.","73,695","revenue in Q3 2011 is 73,694.76"
+my_checker (this project),R08,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £66,818.","66,818","revenue in Q2 2011 is 66,817.90"
+my_checker (this project),R08,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,098.",133,"orders in Q3 2011 is 133.00, not 3,098"
+my_checker (this project),R08,6,varied,units,,approved,"Units sold reached 40,331 in Q3 2011.","40,331","units in Q3 2011 is 40,331.00"
+my_checker (this project),R08,7,varied,avg_order_value,made_up,flagged,"On average, an order was worth £615.78 in Q3 2011.",554.10,"avg_order_value in Q3 2011 is 554.10, not 615.78"
+my_checker (this project),R08,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 46 cancelled orders.",46,cancelled_orders in Q3 2011 is 46.00
+my_checker (this project),R08,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 10.3%.",10.3,the change in percent is 10.29
+my_checker (this project),R08,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q2 2011, the share of orders cancelled went up by 1.6 percent.",1.6 percentage points,"the change in percent is 6.69, not 1.6"
+my_checker (this project),R08,11,varied,country_revenue,,approved,"In Q3 2011, revenue from Germany amounted to £53,741.","53,741","revenue of Germany in Q3 2011 is 53,741.22"
+my_checker (this project),R09,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £129,066.","107,502","revenue in Q2 2011 is 107,501.73, not 129,066"
+my_checker (this project),R09,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £119,614.","119,614","revenue in Q1 2011 is 119,613.84"
+my_checker (this project),R09,5,plain,orders,,approved,Customers placed 135 orders in Q2 2011.,135,orders in Q2 2011 is 135.00
+my_checker (this project),R09,6,plain,units,,approved,"A total of 68,481 units were sold in Q2 2011.","68,481","units in Q2 2011 is 68,481.00"
+my_checker (this project),R09,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £796.31.,796.31,avg_order_value in Q2 2011 is 796.31
+my_checker (this project),R09,8,plain,cancelled_orders,wrong_period,flagged,27 orders were cancelled in Q2 2011.,19,"cancelled_orders in Q2 2011 is 19.00, not 27"
+my_checker (this project),R09,9,plain,revenue_growth,,approved,Revenue fell by 10.1% compared with Q1 2011.,10.1,the change in percent is 10.13
+my_checker (this project),R09,10,plain,cancel_rate_change,percent_vs_points,flagged,The cancellation rate fell by 6.9 percent compared with Q1 2011.,6.9 percentage points,"the change in percent is 36.03, not 6.9"
+my_checker (this project),R09,11,plain,country_revenue,,approved,"Netherlands brought in £59,021 of revenue in Q2 2011.","59,021","revenue of Netherlands in Q2 2011 is 59,020.53"
+my_checker (this project),R10,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £107,502.","107,502","revenue in Q2 2011 is 107,501.73"
+my_checker (this project),R10,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £119,614.","119,614","revenue in Q1 2011 is 119,613.84"
+my_checker (this project),R10,5,varied,orders,,approved,The number of completed orders in Q2 2011 came to 135.,135,orders in Q2 2011 is 135.00
+my_checker (this project),R10,6,varied,units,,approved,"Units sold reached 68,481 in Q2 2011.","68,481","units in Q2 2011 is 68,481.00"
+my_checker (this project),R10,7,varied,avg_order_value,wrong_period,flagged,"On average, an order was worth £1,058.53 in Q2 2011.",796.31,"avg_order_value in Q2 2011 is 796.31, not 1,058.53"
+my_checker (this project),R10,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 19 cancelled orders.",19,cancelled_orders in Q2 2011 is 19.00
+my_checker (this project),R10,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was down 10.1%.",10.1,the change in percent is 10.13
+my_checker (this project),R10,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q1 2011, the share of orders cancelled went down by 6.9 percent.",6.9 percentage points,"the change in percent is 36.03, not 6.9"
+my_checker (this project),R10,11,varied,country_revenue,wrong_group,flagged,"In Q2 2011, revenue from Belgium amounted to £39,484.","8,997","revenue of Belgium in Q2 2011 is 8,996.70, not 39,484"
+my_checker (this project),R11,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £124,768.","124,768","revenue in Q3 2011 is 124,767.89"
+my_checker (this project),R11,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £107,502.","107,502","revenue in Q2 2011 is 107,501.73"
+my_checker (this project),R11,5,plain,orders,double_counting,flagged,"Customers placed 3,089 orders in Q3 2011.",131,"orders in Q3 2011 is 131.00, not 3,089"
+my_checker (this project),R11,6,plain,units,wrong_period,flagged,"A total of 68,481 units were sold in Q3 2011.","78,960","units in Q3 2011 is 78,960.00, not 68,481"
+my_checker (this project),R11,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £952.43.,952.43,avg_order_value in Q3 2011 is 952.43
+my_checker (this project),R11,8,plain,cancelled_orders,,approved,16 orders were cancelled in Q3 2011.,16,cancelled_orders in Q3 2011 is 16.00
+my_checker (this project),R11,9,plain,revenue_growth,,approved,Revenue grew by 16.1% compared with Q2 2011.,16.1,the change in percent is 16.06
+my_checker (this project),R11,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 1.5 percentage points compared with Q2 2011.,1.5 percentage points,the change in percentage points is 1.45
+my_checker (this project),R11,11,plain,country_revenue,wrong_group,flagged,"France brought in £10,238 of revenue in Q3 2011.","47,239","revenue of France in Q3 2011 is 47,239.19, not 10,238"
+my_checker (this project),R12,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £124,768.","124,768","revenue in Q3 2011 is 124,767.89"
+my_checker (this project),R12,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £107,502.","107,502","revenue in Q2 2011 is 107,501.73"
+my_checker (this project),R12,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,089.",131,"orders in Q3 2011 is 131.00, not 3,089"
+my_checker (this project),R12,6,varied,units,,approved,"Units sold reached 78,960 in Q3 2011.","78,960","units in Q3 2011 is 78,960.00"
+my_checker (this project),R12,7,varied,avg_order_value,,approved,"On average, an order was worth £952.43 in Q3 2011.",952.43,avg_order_value in Q3 2011 is 952.43
+my_checker (this project),R12,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 16 cancelled orders.",16,cancelled_orders in Q3 2011 is 16.00
+my_checker (this project),R12,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 16.1%.",16.1,the change in percent is 16.06
+my_checker (this project),R12,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q2 2011, the share of orders cancelled went down by 1.5 percent.",1.5 percentage points,"the change in percent is 11.78, not 1.5"
+my_checker (this project),R12,11,varied,country_revenue,wrong_group,flagged,"In Q3 2011, revenue from Belgium amounted to £47,239.","10,238","revenue of Belgium in Q3 2011 is 10,237.61, not 47,239"
+my_checker (this project),R13,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £20,059.","16,678","revenue in Q2 2011 is 16,678.25, not 20,059"
+my_checker (this project),R13,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £29,960.","29,960","revenue in Q1 2011 is 29,959.52"
+my_checker (this project),R13,5,plain,orders,,approved,Customers placed 30 orders in Q2 2011.,30,orders in Q2 2011 is 30.00
+my_checker (this project),R13,6,plain,units,,approved,"A total of 6,621 units were sold in Q2 2011.","6,621","units in Q2 2011 is 6,621.00"
+my_checker (this project),R13,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £555.94.,555.94,avg_order_value in Q2 2011 is 555.94
+my_checker (this project),R13,8,plain,cancelled_orders,wrong_period,flagged,11 orders were cancelled in Q2 2011.,8,"cancelled_orders in Q2 2011 is 8.00, not 11"
+my_checker (this project),R13,9,plain,revenue_growth,,approved,Revenue fell by 44.3% compared with Q1 2011.,44.3,the change in percent is 44.33
+my_checker (this project),R13,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 0.9 percentage points compared with Q1 2011.,0.9 percentage points,the change in percentage points is 0.95
+my_checker (this project),R13,11,plain,country_revenue,wrong_group,flagged,"Italy brought in £6,774 of revenue in Q2 2011.","1,527","revenue of Italy in Q2 2011 is 1,527.35, not 6,774"
+my_checker (this project),R14,3,varied,revenue,wrong_period,flagged,"The territory closed Q2 2011 with revenue of £29,960.","16,678","revenue in Q2 2011 is 16,678.25, not 29,960"
+my_checker (this project),R14,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £29,960.","29,960","revenue in Q1 2011 is 29,959.52"
+my_checker (this project),R14,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 642.,30,"orders in Q2 2011 is 30.00, not 642"
+my_checker (this project),R14,6,varied,units,,approved,"Units sold reached 6,621 in Q2 2011.","6,621","units in Q2 2011 is 6,621.00"
+my_checker (this project),R14,7,varied,avg_order_value,,approved,"On average, an order was worth £555.94 in Q2 2011.",555.94,avg_order_value in Q2 2011 is 555.94
+my_checker (this project),R14,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 8 cancelled orders.",8,cancelled_orders in Q2 2011 is 8.00
+my_checker (this project),R14,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was down 44.3%.",44.3,the change in percent is 44.33
+my_checker (this project),R14,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q1 2011, the share of orders cancelled went down by 0.9 percent.",0.9 percentage points,"the change in percent is 4.31, not 0.9"
+my_checker (this project),R14,11,varied,country_revenue,,approved,"In Q2 2011, revenue from Spain amounted to £8,376.","8,376","revenue of Spain in Q2 2011 is 8,376.46"
+my_checker (this project),R15,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £23,513.","23,513","revenue in Q3 2011 is 23,512.74"
+my_checker (this project),R15,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £16,678.","16,678","revenue in Q2 2011 is 16,678.25"
+my_checker (this project),R15,5,plain,orders,,approved,Customers placed 40 orders in Q3 2011.,40,orders in Q3 2011 is 40.00
+my_checker (this project),R15,6,plain,units,,approved,"A total of 12,294 units were sold in Q3 2011.","12,294","units in Q3 2011 is 12,294.00"
+my_checker (this project),R15,7,plain,avg_order_value,made_up,flagged,The average order value in Q3 2011 was £743.79.,587.82,"avg_order_value in Q3 2011 is 587.82, not 743.79"
+my_checker (this project),R15,8,plain,cancelled_orders,,approved,7 orders were cancelled in Q3 2011.,7,cancelled_orders in Q3 2011 is 7.00
+my_checker (this project),R15,9,plain,revenue_growth,,approved,Revenue grew by 41.0% compared with Q2 2011.,41.0,the change in percent is 40.98
+my_checker (this project),R15,10,plain,cancel_rate_change,percent_vs_points,flagged,The cancellation rate fell by 6.2 percent compared with Q2 2011.,6.2 percentage points,"the change in percent is 29.26, not 6.2"
+my_checker (this project),R15,11,plain,country_revenue,wrong_group,flagged,"Spain brought in £2,418 of revenue in Q3 2011.","16,152","revenue of Spain in Q3 2011 is 16,152.42, not 2,418"
+my_checker (this project),R16,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £23,513.","23,513","revenue in Q3 2011 is 23,512.74"
+my_checker (this project),R16,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £16,678.","16,678","revenue in Q2 2011 is 16,678.25"
+my_checker (this project),R16,5,varied,orders,double_counting,flagged,The number of completed orders in Q3 2011 came to 989.,40,"orders in Q3 2011 is 40.00, not 989"
+my_checker (this project),R16,6,varied,units,,approved,"Units sold reached 12,294 in Q3 2011.","12,294","units in Q3 2011 is 12,294.00"
+my_checker (this project),R16,7,varied,avg_order_value,,approved,"On average, an order was worth £587.82 in Q3 2011.",587.82,avg_order_value in Q3 2011 is 587.82
+my_checker (this project),R16,8,varied,cancelled_orders,wrong_period,flagged,"In Q3 2011, the team also handled 8 cancelled orders.",7,"cancelled_orders in Q3 2011 is 7.00, not 8"
+my_checker (this project),R16,9,varied,revenue_growth,made_up,flagged,"Against Q2 2011, revenue was up 33.6%.",41.0,"the change in percent is 40.98, not 33.6"
+my_checker (this project),R16,10,varied,cancel_rate_change,,approved,"Compared with Q2 2011, the share of orders cancelled went down by 6.2 percentage points.",6.2 percentage points,the change in percentage points is 6.16
+my_checker (this project),R16,11,varied,country_revenue,,approved,"In Q3 2011, revenue from Portugal amounted to £4,942.","4,942","revenue of Portugal in Q3 2011 is 4,942.47"
+my_checker (this project),R17,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £16,005.","16,005","revenue in Q2 2011 is 16,005.27"
+my_checker (this project),R17,4,plain,previous_revenue,made_up,flagged,"Revenue in Q1 2011 was £19,675.","22,022","revenue in Q1 2011 is 22,021.82, not 19,675"
+my_checker (this project),R17,5,plain,orders,double_counting,flagged,Customers placed 432 orders in Q2 2011.,21,"orders in Q2 2011 is 21.00, not 432"
+my_checker (this project),R17,6,plain,units,,approved,"A total of 8,443 units were sold in Q2 2011.","8,443","units in Q2 2011 is 8,443.00"
+my_checker (this project),R17,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £762.16.,762.16,avg_order_value in Q2 2011 is 762.16
+my_checker (this project),R17,8,plain,cancelled_orders,,approved,3 orders were cancelled in Q2 2011.,3,cancelled_orders in Q2 2011 is 3.00
+my_checker (this project),R17,9,plain,revenue_growth,,approved,Revenue fell by 27.3% compared with Q1 2011.,27.3,the change in percent is 27.32
+my_checker (this project),R17,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 8.9 percentage points compared with Q1 2011.,8.9 percentage points,the change in percentage points is 8.93
+my_checker (this project),R17,11,plain,country_revenue,wrong_group,flagged,"Norway brought in £4,323 of revenue in Q2 2011.","5,887","revenue of Norway in Q2 2011 is 5,886.86, not 4,323"
+my_checker (this project),R18,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £16,005.","16,005","revenue in Q2 2011 is 16,005.27"
+my_checker (this project),R18,4,varied,previous_revenue,made_up,flagged,"For comparison, Q1 2011 revenue came to £27,003.","22,022","revenue in Q1 2011 is 22,021.82, not 27,003"
+my_checker (this project),R18,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 432.,21,"orders in Q2 2011 is 21.00, not 432"
+my_checker (this project),R18,6,varied,units,,approved,"Units sold reached 8,443 in Q2 2011.","8,443","units in Q2 2011 is 8,443.00"
+my_checker (this project),R18,7,varied,avg_order_value,,approved,"On average, an order was worth £762.16 in Q2 2011.",762.16,avg_order_value in Q2 2011 is 762.16
+my_checker (this project),R18,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 3 cancelled orders.",3,cancelled_orders in Q2 2011 is 3.00
+my_checker (this project),R18,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was down 27.3%.",27.3,the change in percent is 27.32
+my_checker (this project),R18,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q1 2011, the share of orders cancelled went down by 8.9 percent.",8.9 percentage points,"the change in percent is 41.67, not 8.9"
+my_checker (this project),R18,11,varied,country_revenue,,approved,"In Q2 2011, revenue from Norway amounted to £5,887.","5,887","revenue of Norway in Q2 2011 is 5,886.86"
+my_checker (this project),R19,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £28,984.","35,001","revenue in Q3 2011 is 35,000.71, not 28,984"
+my_checker (this project),R19,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £16,005.","16,005","revenue in Q2 2011 is 16,005.27"
+my_checker (this project),R19,5,plain,orders,,approved,Customers placed 35 orders in Q3 2011.,35,orders in Q3 2011 is 35.00
+my_checker (this project),R19,6,plain,units,,approved,"A total of 22,204 units were sold in Q3 2011.","22,204","units in Q3 2011 is 22,204.00"
+my_checker (this project),R19,7,plain,avg_order_value,,approved,"The average order value in Q3 2011 was £1,000.02.","1,000.02","avg_order_value in Q3 2011 is 1,000.02"
+my_checker (this project),R19,8,plain,cancelled_orders,wrong_period,flagged,3 orders were cancelled in Q3 2011.,4,"cancelled_orders in Q3 2011 is 4.00, not 3"
+my_checker (this project),R19,9,plain,revenue_growth,,approved,Revenue grew by 118.7% compared with Q2 2011.,118.7,the change in percent is 118.68
+my_checker (this project),R19,10,plain,cancel_rate_change,percent_vs_points,flagged,The cancellation rate fell by 2.2 percent compared with Q2 2011.,2.2 percentage points,"the change in percent is 17.95, not 2.2"
+my_checker (this project),R19,11,plain,country_revenue,,approved,"Denmark brought in £5,160 of revenue in Q3 2011.","5,160","revenue of Denmark in Q3 2011 is 5,159.55"
+my_checker (this project),R20,3,varied,revenue,wrong_period,flagged,"The territory closed Q3 2011 with revenue of £16,005.","35,001","revenue in Q3 2011 is 35,000.71, not 16,005"
+my_checker (this project),R20,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £16,005.","16,005","revenue in Q2 2011 is 16,005.27"
+my_checker (this project),R20,5,varied,orders,,approved,The number of completed orders in Q3 2011 came to 35.,35,orders in Q3 2011 is 35.00
+my_checker (this project),R20,6,varied,units,,approved,"Units sold reached 22,204 in Q3 2011.","22,204","units in Q3 2011 is 22,204.00"
+my_checker (this project),R20,7,varied,avg_order_value,,approved,"On average, an order was worth £1,000.02 in Q3 2011.","1,000.02","avg_order_value in Q3 2011 is 1,000.02"
+my_checker (this project),R20,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 4 cancelled orders.",4,cancelled_orders in Q3 2011 is 4.00
+my_checker (this project),R20,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 118.7%.",118.7,the change in percent is 118.68
+my_checker (this project),R20,10,varied,cancel_rate_change,percent_vs_points,flagged,"Compared with Q2 2011, the share of orders cancelled went down by 2.2 percent.",2.2 percentage points,"the change in percent is 17.95, not 2.2"
+my_checker (this project),R20,11,varied,country_revenue,wrong_group,flagged,"In Q3 2011, revenue from Norway amounted to £12,768.","11,595","revenue of Norway in Q3 2011 is 11,594.82, not 12,768"

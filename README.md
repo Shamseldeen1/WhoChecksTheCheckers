@@ -14,6 +14,11 @@ and gave the reports to three open-source checkers. An answer key knows where ev
 | [numcheck](https://github.com/jaydonchua8/numcheck) | 58 | 22 | 36 | **0** | 102 | **7** |
 | [RecomputeCheck](https://github.com/acsuopeople-del/RecomputeCheck-) | 39 | 19 | 20 | **0** | 61 | **0** |
 | [ai-report-verifier](https://github.com/Seba3y7/ai-report-verifier) | 44 | 32 | 0 | **12** | 76 | **0** |
+| my_checker (this project) | 60 | 60 | 0 | **0** | 120 | **0** |
+
+**Do not read the last row as "the best tool".** my_checker was written after the exam, by people who had seen
+its sentences. The other tools had not. The row shows that these mistakes *can* be caught, not that the
+problem is solved. See [Limits](#limits).
 
 Each tool is graded only on the claims its own documentation says it handles, so the totals differ.
 
@@ -21,7 +26,7 @@ Each tool is graded only on the claims its own documentation says it handles, so
    uses a true number that belongs to another country. ai-report-verifier approved all 12 of these.
 2. **"Safe" can mean "ask a human".** numcheck and RecomputeCheck missed nothing, but they
    sent more than half of the *correct* sentences to a human too (64 of 102 and 40 of 61).
-3. **Nobody caught "1.2 percent" written instead of "1.2 percentage points".** Only numcheck and
+3. **None of the three tools caught "1.2 percent" written instead of "1.2 percentage points".** Only numcheck and
    the baseline were in scope. numcheck sent all 12 to a human, the baseline approved all 12.
 4. **Catching can be luck.** numcheck flagged all 12 wrong-country sentences, but it also
    flagged all 7 correct ones, because it read "revenue from EIRE" as the total revenue.
@@ -80,9 +85,13 @@ flowchart LR
 - For RecomputeCheck I test its Python engine, not its web app.
 - ai-report-verifier receives only the current quarter, which makes "wrong quarter" easier for it.
 
+- my_checker knows this shop's metrics and a short list of words. On harder sentences it still makes mistakes:
+  it calls "Last quarter, revenue was £1,636,048" wrong (it does not understand "last quarter"), and it
+  approves "Cancelled orders cost us £806" (806 is a count, not money). It sends "Turnover was..." to a human.
+
 ## Next
 
-- My own checker (`exam/checkers/my_checker.py`)
+- Teach my_checker the sentences above
 - A language model as a checker
 - Reports written by AI and by people, and two more datasets
 

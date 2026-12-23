@@ -10,4 +10,4 @@ Teach the file or idea given in $ARGUMENTS. If nothing is given, ask which part 
 4. Ask one question. Wait for his answer. If it is wrong, explain it another way and ask again.
 5. Give one small thing to change and run, and ask him to guess the result first.
 
-For my_checker: give hints only, never the finished code.
+For my_checker: Claude wrote the first version. After explaining it, let him fix one of its limits from the README.
