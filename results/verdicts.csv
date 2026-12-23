@@ -1,0 +1,561 @@
+checker,report,line,style,metric,mistake,verdict,sentence,truth,why
+number search (baseline),R01,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £1,786,126.","1,786,126",the number exists in the data
+number search (baseline),R01,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £1,636,048.","1,636,048",the number exists in the data
+number search (baseline),R01,5,plain,orders,double_counting,flagged,"Customers placed 93,473 orders in Q2 2011.","4,124",the number is nowhere in the data
+number search (baseline),R01,6,plain,units,,approved,"A total of 927,123 units were sold in Q2 2011.","927,123",the number exists in the data
+number search (baseline),R01,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £433.11.,433.11,the number exists in the data
+number search (baseline),R01,8,plain,cancelled_orders,wrong_period,approved,709 orders were cancelled in Q2 2011.,806,the number exists in the data
+number search (baseline),R01,9,plain,revenue_growth,,approved,Revenue grew by 9.2% compared with Q1 2011.,9.2,the number exists in the data
+number search (baseline),R01,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 1.2 percentage points compared with Q1 2011.,1.2 percentage points,the number exists in the data
+number search (baseline),R01,11,plain,country_revenue,wrong_group,approved,"Channel Islands brought in £50,438 of revenue in Q2 2011.","3,560",the number exists in the data
+number search (baseline),R02,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £1,786,126.","1,786,126",the number exists in the data
+number search (baseline),R02,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £1,636,048.","1,636,048",the number exists in the data
+number search (baseline),R02,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 93,473.","4,124",the number is nowhere in the data
+number search (baseline),R02,6,varied,units,,approved,"Units sold reached 927,123 in Q2 2011.","927,123",the number exists in the data
+number search (baseline),R02,7,varied,avg_order_value,,approved,"On average, an order was worth £433.11 in Q2 2011.",433.11,the number exists in the data
+number search (baseline),R02,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 806 cancelled orders.",806,the number exists in the data
+number search (baseline),R02,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was up 9.2%.",9.2,the number exists in the data
+number search (baseline),R02,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q1 2011, the share of orders cancelled went down by 1.2 percent.",1.2 percentage points,the number exists in the data
+number search (baseline),R02,11,varied,country_revenue,wrong_group,approved,"In Q2 2011, revenue from United Kingdom amounted to £3,560.","1,732,128",the number exists in the data
+number search (baseline),R03,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £2,852,814.","2,201,958",the number is nowhere in the data
+number search (baseline),R03,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £1,786,126.","1,786,126",the number exists in the data
+number search (baseline),R03,5,plain,orders,,approved,"Customers placed 4,282 orders in Q3 2011.","4,282",the number exists in the data
+number search (baseline),R03,6,plain,units,wrong_period,approved,"A total of 927,123 units were sold in Q3 2011.","1,200,212",the number exists in the data
+number search (baseline),R03,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £514.24.,514.24,the number exists in the data
+number search (baseline),R03,8,plain,cancelled_orders,,approved,800 orders were cancelled in Q3 2011.,800,the number exists in the data
+number search (baseline),R03,9,plain,revenue_growth,,approved,Revenue grew by 23.3% compared with Q2 2011.,23.3,the number exists in the data
+number search (baseline),R03,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 0.6 percentage points compared with Q2 2011.,0.6 percentage points,the number exists in the data
+number search (baseline),R03,11,plain,country_revenue,wrong_group,approved,"United Kingdom brought in £6,211 of revenue in Q3 2011.","2,091,741",the number exists in the data
+number search (baseline),R04,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £2,201,958.","2,201,958",the number exists in the data
+number search (baseline),R04,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £1,786,126.","1,786,126",the number exists in the data
+number search (baseline),R04,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 112,269.","4,282",the number is nowhere in the data
+number search (baseline),R04,6,varied,units,wrong_period,approved,"Units sold reached 927,123 in Q3 2011.","1,200,212",the number exists in the data
+number search (baseline),R04,7,varied,avg_order_value,,approved,"On average, an order was worth £514.24 in Q3 2011.",514.24,the number exists in the data
+number search (baseline),R04,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 800 cancelled orders.",800,the number exists in the data
+number search (baseline),R04,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 23.3%.",23.3,the number exists in the data
+number search (baseline),R04,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q2 2011, the share of orders cancelled went down by 0.6 percent.",0.6 percentage points,the number exists in the data
+number search (baseline),R04,11,varied,country_revenue,,approved,"In Q3 2011, revenue from EIRE amounted to £104,007.","104,007",the number exists in the data
+number search (baseline),R05,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £66,818.","66,818",the number exists in the data
+number search (baseline),R05,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £51,837.","51,837",the number exists in the data
+number search (baseline),R05,5,plain,orders,,approved,Customers placed 104 orders in Q2 2011.,104,the number exists in the data
+number search (baseline),R05,6,plain,units,,approved,"A total of 34,081 units were sold in Q2 2011.","34,081",the number exists in the data
+number search (baseline),R05,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £642.48.,642.48,the number exists in the data
+number search (baseline),R05,8,plain,cancelled_orders,,approved,33 orders were cancelled in Q2 2011.,33,the number exists in the data
+number search (baseline),R05,9,plain,revenue_growth,made_up,flagged,Revenue grew by 21.0% compared with Q1 2011.,28.9,the number is nowhere in the data
+number search (baseline),R05,10,plain,cancel_rate_change,percent_vs_points,approved,The cancellation rate fell by 0.7 percent compared with Q1 2011.,0.7 percentage points,the number exists in the data
+number search (baseline),R05,11,plain,country_revenue,wrong_group,approved,"Austria brought in £13,591 of revenue in Q2 2011.","1,930",the number exists in the data
+number search (baseline),R06,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £66,818.","66,818",the number exists in the data
+number search (baseline),R06,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £51,837.","51,837",the number exists in the data
+number search (baseline),R06,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 2,285.",104,the number is nowhere in the data
+number search (baseline),R06,6,varied,units,wrong_period,approved,"Units sold reached 27,447 in Q2 2011.","34,081",the number exists in the data
+number search (baseline),R06,7,varied,avg_order_value,,approved,"On average, an order was worth £642.48 in Q2 2011.",642.48,the number exists in the data
+number search (baseline),R06,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 33 cancelled orders.",33,the number exists in the data
+number search (baseline),R06,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was up 28.9%.",28.9,the number exists in the data
+number search (baseline),R06,10,varied,cancel_rate_change,,approved,"Compared with Q1 2011, the share of orders cancelled went down by 0.7 percentage points.",0.7 percentage points,the number exists in the data
+number search (baseline),R06,11,varied,country_revenue,made_up,flagged,"In Q2 2011, revenue from Austria amounted to £2,453.","1,930",the number is nowhere in the data
+number search (baseline),R07,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £58,468.","73,695",the number is nowhere in the data
+number search (baseline),R07,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £66,818.","66,818",the number exists in the data
+number search (baseline),R07,5,plain,orders,double_counting,flagged,"Customers placed 3,098 orders in Q3 2011.",133,the number is nowhere in the data
+number search (baseline),R07,6,plain,units,,approved,"A total of 40,331 units were sold in Q3 2011.","40,331",the number exists in the data
+number search (baseline),R07,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £554.10.,554.10,the number exists in the data
+number search (baseline),R07,8,plain,cancelled_orders,,approved,46 orders were cancelled in Q3 2011.,46,the number exists in the data
+number search (baseline),R07,9,plain,revenue_growth,,approved,Revenue grew by 10.3% compared with Q2 2011.,10.3,the number exists in the data
+number search (baseline),R07,10,plain,cancel_rate_change,,approved,The cancellation rate rose by 1.6 percentage points compared with Q2 2011.,1.6 percentage points,the number exists in the data
+number search (baseline),R07,11,plain,country_revenue,wrong_group,approved,"Switzerland brought in £2,708 of revenue in Q3 2011.","17,246",the number exists in the data
+number search (baseline),R08,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £73,695.","73,695",the number exists in the data
+number search (baseline),R08,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £66,818.","66,818",the number exists in the data
+number search (baseline),R08,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,098.",133,the number is nowhere in the data
+number search (baseline),R08,6,varied,units,,approved,"Units sold reached 40,331 in Q3 2011.","40,331",the number exists in the data
+number search (baseline),R08,7,varied,avg_order_value,made_up,flagged,"On average, an order was worth £615.78 in Q3 2011.",554.10,the number is nowhere in the data
+number search (baseline),R08,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 46 cancelled orders.",46,the number exists in the data
+number search (baseline),R08,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 10.3%.",10.3,the number exists in the data
+number search (baseline),R08,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q2 2011, the share of orders cancelled went up by 1.6 percent.",1.6 percentage points,the number exists in the data
+number search (baseline),R08,11,varied,country_revenue,,approved,"In Q3 2011, revenue from Germany amounted to £53,741.","53,741",the number exists in the data
+number search (baseline),R09,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £129,066.","107,502",the number is nowhere in the data
+number search (baseline),R09,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £119,614.","119,614",the number exists in the data
+number search (baseline),R09,5,plain,orders,,approved,Customers placed 135 orders in Q2 2011.,135,the number exists in the data
+number search (baseline),R09,6,plain,units,,approved,"A total of 68,481 units were sold in Q2 2011.","68,481",the number exists in the data
+number search (baseline),R09,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £796.31.,796.31,the number exists in the data
+number search (baseline),R09,8,plain,cancelled_orders,wrong_period,approved,27 orders were cancelled in Q2 2011.,19,the number exists in the data
+number search (baseline),R09,9,plain,revenue_growth,,approved,Revenue fell by 10.1% compared with Q1 2011.,10.1,the number exists in the data
+number search (baseline),R09,10,plain,cancel_rate_change,percent_vs_points,approved,The cancellation rate fell by 6.9 percent compared with Q1 2011.,6.9 percentage points,the number exists in the data
+number search (baseline),R09,11,plain,country_revenue,,approved,"Netherlands brought in £59,021 of revenue in Q2 2011.","59,021",the number exists in the data
+number search (baseline),R10,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £107,502.","107,502",the number exists in the data
+number search (baseline),R10,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £119,614.","119,614",the number exists in the data
+number search (baseline),R10,5,varied,orders,,approved,The number of completed orders in Q2 2011 came to 135.,135,the number exists in the data
+number search (baseline),R10,6,varied,units,,approved,"Units sold reached 68,481 in Q2 2011.","68,481",the number exists in the data
+number search (baseline),R10,7,varied,avg_order_value,wrong_period,approved,"On average, an order was worth £1,058.53 in Q2 2011.",796.31,the number exists in the data
+number search (baseline),R10,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 19 cancelled orders.",19,the number exists in the data
+number search (baseline),R10,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was down 10.1%.",10.1,the number exists in the data
+number search (baseline),R10,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q1 2011, the share of orders cancelled went down by 6.9 percent.",6.9 percentage points,the number exists in the data
+number search (baseline),R10,11,varied,country_revenue,wrong_group,approved,"In Q2 2011, revenue from Belgium amounted to £39,484.","8,997",the number exists in the data
+number search (baseline),R11,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £124,768.","124,768",the number exists in the data
+number search (baseline),R11,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £107,502.","107,502",the number exists in the data
+number search (baseline),R11,5,plain,orders,double_counting,flagged,"Customers placed 3,089 orders in Q3 2011.",131,the number is nowhere in the data
+number search (baseline),R11,6,plain,units,wrong_period,approved,"A total of 68,481 units were sold in Q3 2011.","78,960",the number exists in the data
+number search (baseline),R11,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £952.43.,952.43,the number exists in the data
+number search (baseline),R11,8,plain,cancelled_orders,,approved,16 orders were cancelled in Q3 2011.,16,the number exists in the data
+number search (baseline),R11,9,plain,revenue_growth,,approved,Revenue grew by 16.1% compared with Q2 2011.,16.1,the number exists in the data
+number search (baseline),R11,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 1.5 percentage points compared with Q2 2011.,1.5 percentage points,the number exists in the data
+number search (baseline),R11,11,plain,country_revenue,wrong_group,approved,"France brought in £10,238 of revenue in Q3 2011.","47,239",the number exists in the data
+number search (baseline),R12,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £124,768.","124,768",the number exists in the data
+number search (baseline),R12,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £107,502.","107,502",the number exists in the data
+number search (baseline),R12,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,089.",131,the number is nowhere in the data
+number search (baseline),R12,6,varied,units,,approved,"Units sold reached 78,960 in Q3 2011.","78,960",the number exists in the data
+number search (baseline),R12,7,varied,avg_order_value,,approved,"On average, an order was worth £952.43 in Q3 2011.",952.43,the number exists in the data
+number search (baseline),R12,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 16 cancelled orders.",16,the number exists in the data
+number search (baseline),R12,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 16.1%.",16.1,the number exists in the data
+number search (baseline),R12,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q2 2011, the share of orders cancelled went down by 1.5 percent.",1.5 percentage points,the number exists in the data
+number search (baseline),R12,11,varied,country_revenue,wrong_group,approved,"In Q3 2011, revenue from Belgium amounted to £47,239.","10,238",the number exists in the data
+number search (baseline),R13,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £20,059.","16,678",the number is nowhere in the data
+number search (baseline),R13,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £29,960.","29,960",the number exists in the data
+number search (baseline),R13,5,plain,orders,,approved,Customers placed 30 orders in Q2 2011.,30,the number exists in the data
+number search (baseline),R13,6,plain,units,,approved,"A total of 6,621 units were sold in Q2 2011.","6,621",the number exists in the data
+number search (baseline),R13,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £555.94.,555.94,the number exists in the data
+number search (baseline),R13,8,plain,cancelled_orders,wrong_period,approved,11 orders were cancelled in Q2 2011.,8,the number exists in the data
+number search (baseline),R13,9,plain,revenue_growth,,approved,Revenue fell by 44.3% compared with Q1 2011.,44.3,the number exists in the data
+number search (baseline),R13,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 0.9 percentage points compared with Q1 2011.,0.9 percentage points,the number exists in the data
+number search (baseline),R13,11,plain,country_revenue,wrong_group,approved,"Italy brought in £6,774 of revenue in Q2 2011.","1,527",the number exists in the data
+number search (baseline),R14,3,varied,revenue,wrong_period,approved,"The territory closed Q2 2011 with revenue of £29,960.","16,678",the number exists in the data
+number search (baseline),R14,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £29,960.","29,960",the number exists in the data
+number search (baseline),R14,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 642.,30,the number is nowhere in the data
+number search (baseline),R14,6,varied,units,,approved,"Units sold reached 6,621 in Q2 2011.","6,621",the number exists in the data
+number search (baseline),R14,7,varied,avg_order_value,,approved,"On average, an order was worth £555.94 in Q2 2011.",555.94,the number exists in the data
+number search (baseline),R14,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 8 cancelled orders.",8,the number exists in the data
+number search (baseline),R14,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was down 44.3%.",44.3,the number exists in the data
+number search (baseline),R14,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q1 2011, the share of orders cancelled went down by 0.9 percent.",0.9 percentage points,the number exists in the data
+number search (baseline),R14,11,varied,country_revenue,,approved,"In Q2 2011, revenue from Spain amounted to £8,376.","8,376",the number exists in the data
+number search (baseline),R15,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £23,513.","23,513",the number exists in the data
+number search (baseline),R15,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £16,678.","16,678",the number exists in the data
+number search (baseline),R15,5,plain,orders,,approved,Customers placed 40 orders in Q3 2011.,40,the number exists in the data
+number search (baseline),R15,6,plain,units,,approved,"A total of 12,294 units were sold in Q3 2011.","12,294",the number exists in the data
+number search (baseline),R15,7,plain,avg_order_value,made_up,flagged,The average order value in Q3 2011 was £743.79.,587.82,the number is nowhere in the data
+number search (baseline),R15,8,plain,cancelled_orders,,approved,7 orders were cancelled in Q3 2011.,7,the number exists in the data
+number search (baseline),R15,9,plain,revenue_growth,,approved,Revenue grew by 41.0% compared with Q2 2011.,41.0,the number exists in the data
+number search (baseline),R15,10,plain,cancel_rate_change,percent_vs_points,approved,The cancellation rate fell by 6.2 percent compared with Q2 2011.,6.2 percentage points,the number exists in the data
+number search (baseline),R15,11,plain,country_revenue,wrong_group,approved,"Spain brought in £2,418 of revenue in Q3 2011.","16,152",the number exists in the data
+number search (baseline),R16,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £23,513.","23,513",the number exists in the data
+number search (baseline),R16,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £16,678.","16,678",the number exists in the data
+number search (baseline),R16,5,varied,orders,double_counting,flagged,The number of completed orders in Q3 2011 came to 989.,40,the number is nowhere in the data
+number search (baseline),R16,6,varied,units,,approved,"Units sold reached 12,294 in Q3 2011.","12,294",the number exists in the data
+number search (baseline),R16,7,varied,avg_order_value,,approved,"On average, an order was worth £587.82 in Q3 2011.",587.82,the number exists in the data
+number search (baseline),R16,8,varied,cancelled_orders,wrong_period,approved,"In Q3 2011, the team also handled 8 cancelled orders.",7,the number exists in the data
+number search (baseline),R16,9,varied,revenue_growth,made_up,flagged,"Against Q2 2011, revenue was up 33.6%.",41.0,the number is nowhere in the data
+number search (baseline),R16,10,varied,cancel_rate_change,,approved,"Compared with Q2 2011, the share of orders cancelled went down by 6.2 percentage points.",6.2 percentage points,the number exists in the data
+number search (baseline),R16,11,varied,country_revenue,,approved,"In Q3 2011, revenue from Portugal amounted to £4,942.","4,942",the number exists in the data
+number search (baseline),R17,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £16,005.","16,005",the number exists in the data
+number search (baseline),R17,4,plain,previous_revenue,made_up,flagged,"Revenue in Q1 2011 was £19,675.","22,022",the number is nowhere in the data
+number search (baseline),R17,5,plain,orders,double_counting,flagged,Customers placed 432 orders in Q2 2011.,21,the number is nowhere in the data
+number search (baseline),R17,6,plain,units,,approved,"A total of 8,443 units were sold in Q2 2011.","8,443",the number exists in the data
+number search (baseline),R17,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £762.16.,762.16,the number exists in the data
+number search (baseline),R17,8,plain,cancelled_orders,,approved,3 orders were cancelled in Q2 2011.,3,the number exists in the data
+number search (baseline),R17,9,plain,revenue_growth,,approved,Revenue fell by 27.3% compared with Q1 2011.,27.3,the number exists in the data
+number search (baseline),R17,10,plain,cancel_rate_change,,approved,The cancellation rate fell by 8.9 percentage points compared with Q1 2011.,8.9 percentage points,the number exists in the data
+number search (baseline),R17,11,plain,country_revenue,wrong_group,approved,"Norway brought in £4,323 of revenue in Q2 2011.","5,887",the number exists in the data
+number search (baseline),R18,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £16,005.","16,005",the number exists in the data
+number search (baseline),R18,4,varied,previous_revenue,made_up,flagged,"For comparison, Q1 2011 revenue came to £27,003.","22,022",the number is nowhere in the data
+number search (baseline),R18,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 432.,21,the number is nowhere in the data
+number search (baseline),R18,6,varied,units,,approved,"Units sold reached 8,443 in Q2 2011.","8,443",the number exists in the data
+number search (baseline),R18,7,varied,avg_order_value,,approved,"On average, an order was worth £762.16 in Q2 2011.",762.16,the number exists in the data
+number search (baseline),R18,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 3 cancelled orders.",3,the number exists in the data
+number search (baseline),R18,9,varied,revenue_growth,,approved,"Against Q1 2011, revenue was down 27.3%.",27.3,the number exists in the data
+number search (baseline),R18,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q1 2011, the share of orders cancelled went down by 8.9 percent.",8.9 percentage points,the number exists in the data
+number search (baseline),R18,11,varied,country_revenue,,approved,"In Q2 2011, revenue from Norway amounted to £5,887.","5,887",the number exists in the data
+number search (baseline),R19,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £28,984.","35,001",the number is nowhere in the data
+number search (baseline),R19,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £16,005.","16,005",the number exists in the data
+number search (baseline),R19,5,plain,orders,,approved,Customers placed 35 orders in Q3 2011.,35,the number exists in the data
+number search (baseline),R19,6,plain,units,,approved,"A total of 22,204 units were sold in Q3 2011.","22,204",the number exists in the data
+number search (baseline),R19,7,plain,avg_order_value,,approved,"The average order value in Q3 2011 was £1,000.02.","1,000.02",the number exists in the data
+number search (baseline),R19,8,plain,cancelled_orders,wrong_period,approved,3 orders were cancelled in Q3 2011.,4,the number exists in the data
+number search (baseline),R19,9,plain,revenue_growth,,approved,Revenue grew by 118.7% compared with Q2 2011.,118.7,the number exists in the data
+number search (baseline),R19,10,plain,cancel_rate_change,percent_vs_points,approved,The cancellation rate fell by 2.2 percent compared with Q2 2011.,2.2 percentage points,the number exists in the data
+number search (baseline),R19,11,plain,country_revenue,,approved,"Denmark brought in £5,160 of revenue in Q3 2011.","5,160",the number exists in the data
+number search (baseline),R20,3,varied,revenue,wrong_period,approved,"The territory closed Q3 2011 with revenue of £16,005.","35,001",the number exists in the data
+number search (baseline),R20,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £16,005.","16,005",the number exists in the data
+number search (baseline),R20,5,varied,orders,,approved,The number of completed orders in Q3 2011 came to 35.,35,the number exists in the data
+number search (baseline),R20,6,varied,units,,approved,"Units sold reached 22,204 in Q3 2011.","22,204",the number exists in the data
+number search (baseline),R20,7,varied,avg_order_value,,approved,"On average, an order was worth £1,000.02 in Q3 2011.","1,000.02",the number exists in the data
+number search (baseline),R20,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 4 cancelled orders.",4,the number exists in the data
+number search (baseline),R20,9,varied,revenue_growth,,approved,"Against Q2 2011, revenue was up 118.7%.",118.7,the number exists in the data
+number search (baseline),R20,10,varied,cancel_rate_change,percent_vs_points,approved,"Compared with Q2 2011, the share of orders cancelled went down by 2.2 percent.",2.2 percentage points,the number exists in the data
+number search (baseline),R20,11,varied,country_revenue,wrong_group,approved,"In Q3 2011, revenue from Norway amounted to £12,768.","11,595",the number exists in the data
+numcheck,R01,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £1,786,126.","1,786,126","supported: line 10 (revenue 2011Q2 = 1,786.12615)"
+numcheck,R01,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £1,636,048.","1,636,048","supported: line 10 (revenue 2011Q1 = 1,636.04829)"
+numcheck,R01,5,plain,orders,double_counting,review,"Customers placed 93,473 orders in Q2 2011.","4,124",unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R01,6,plain,units,,review,"A total of 927,123 units were sold in Q2 2011.","927,123",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R01,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £433.11.,433.11,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R01,8,plain,cancelled_orders,wrong_period,review,709 orders were cancelled in Q2 2011.,806,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q1)
+numcheck,R01,10,plain,cancel_rate_change,,review,The cancellation rate fell by 1.2 percentage points compared with Q1 2011.,1.2 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R01,11,plain,country_revenue,wrong_group,flagged,"Channel Islands brought in £50,438 of revenue in Q2 2011.","3,560","wrong_metric: this is revenue_from_eire, not revenue; source: line 13 (revenue_from_eire 2011Q2 = 50.43783)"
+numcheck,R02,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £1,786,126.","1,786,126","supported: line 10 (revenue 2011Q2 = 1,786.12615)"
+numcheck,R02,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £1,636,048.","1,636,048","supported: line 10 (revenue 2011Q1 = 1,636.04829)"
+numcheck,R02,5,varied,orders,double_counting,review,"The number of completed orders in Q2 2011 came to 93,473.","4,124",unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R02,6,varied,units,,review,"Units sold reached 927,123 in Q2 2011.","927,123",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R02,7,varied,avg_order_value,,review,"On average, an order was worth £433.11 in Q2 2011.",433.11,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R02,8,varied,cancelled_orders,,review,"In Q2 2011, the team also handled 806 cancelled orders.",806,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R02,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q1 2011, the share of orders cancelled went down by 1.2 percent.",1.2 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R02,11,varied,country_revenue,wrong_group,flagged,"In Q2 2011, revenue from United Kingdom amounted to £3,560.","1,732,128","wrong_metric: this is revenue_from_channel_islands, not revenue; source: line 14 (revenue_from_channel_islands 2011Q2 = 3.56027)"
+numcheck,R03,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £2,852,814.","2,201,958","value_mismatch: source says otherwise: line 10 (revenue 2011Q3 = 2,201.95796)"
+numcheck,R03,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £1,786,126.","1,786,126","supported: line 10 (revenue 2011Q2 = 1,786.12615)"
+numcheck,R03,5,plain,orders,,review,"Customers placed 4,282 orders in Q3 2011.","4,282",unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q3)
+numcheck,R03,6,plain,units,wrong_period,review,"A total of 927,123 units were sold in Q3 2011.","1,200,212",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R03,7,plain,avg_order_value,,review,The average order value in Q3 2011 was £514.24.,514.24,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R03,8,plain,cancelled_orders,,review,800 orders were cancelled in Q3 2011.,800,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3)
+numcheck,R03,10,plain,cancel_rate_change,,review,The cancellation rate fell by 0.6 percentage points compared with Q2 2011.,0.6 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R03,11,plain,country_revenue,wrong_group,flagged,"United Kingdom brought in £6,211 of revenue in Q3 2011.","2,091,741","wrong_metric: this is revenue_from_channel_islands, not revenue; source: line 14 (revenue_from_channel_islands 2011Q3 = 6.21063)"
+numcheck,R04,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £2,201,958.","2,201,958","supported: line 10 (revenue 2011Q3 = 2,201.95796)"
+numcheck,R04,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £1,786,126.","1,786,126","supported: line 10 (revenue 2011Q2 = 1,786.12615)"
+numcheck,R04,5,varied,orders,double_counting,review,"The number of completed orders in Q3 2011 came to 112,269.","4,282",unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R04,6,varied,units,wrong_period,review,"Units sold reached 927,123 in Q3 2011.","1,200,212",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R04,7,varied,avg_order_value,,review,"On average, an order was worth £514.24 in Q3 2011.",514.24,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R04,8,varied,cancelled_orders,,review,"In Q3 2011, the team also handled 800 cancelled orders.",800,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3)
+numcheck,R04,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q2 2011, the share of orders cancelled went down by 0.6 percent.",0.6 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R04,11,varied,country_revenue,,flagged,"In Q3 2011, revenue from EIRE amounted to £104,007.","104,007","wrong_metric: this is revenue_from_eire, not revenue; source: line 13 (revenue_from_eire 2011Q3 = 104.00675)"
+numcheck,R05,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £66,818.","66,818",supported: line 10 (revenue 2011Q2 = 66.81790)
+numcheck,R05,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £51,837.","51,837",supported: line 10 (revenue 2011Q1 = 51.83744)
+numcheck,R05,5,plain,orders,,review,Customers placed 104 orders in Q2 2011.,104,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q2)
+numcheck,R05,6,plain,units,,review,"A total of 34,081 units were sold in Q2 2011.","34,081",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R05,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £642.48.,642.48,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R05,8,plain,cancelled_orders,,review,33 orders were cancelled in Q2 2011.,33,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R05,10,plain,cancel_rate_change,percent_vs_points,review,The cancellation rate fell by 0.7 percent compared with Q1 2011.,0.7 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R05,11,plain,country_revenue,wrong_group,flagged,"Austria brought in £13,591 of revenue in Q2 2011.","1,930","wrong_metric: this is revenue_from_switzerland, not revenue; source: line 13 (revenue_from_switzerland 2011Q2 = 13.59110)"
+numcheck,R06,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £66,818.","66,818",supported: line 10 (revenue 2011Q2 = 66.81790)
+numcheck,R06,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £51,837.","51,837",supported: line 10 (revenue 2011Q1 = 51.83744)
+numcheck,R06,5,varied,orders,double_counting,review,"The number of completed orders in Q2 2011 came to 2,285.",104,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R06,6,varied,units,wrong_period,review,"Units sold reached 27,447 in Q2 2011.","34,081",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q1)
+numcheck,R06,7,varied,avg_order_value,,review,"On average, an order was worth £642.48 in Q2 2011.",642.48,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R06,8,varied,cancelled_orders,,review,"In Q2 2011, the team also handled 33 cancelled orders.",33,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R06,10,varied,cancel_rate_change,,review,"Compared with Q1 2011, the share of orders cancelled went down by 0.7 percentage points.",0.7 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R06,11,varied,country_revenue,made_up,flagged,"In Q2 2011, revenue from Austria amounted to £2,453.","1,930",value_mismatch: source says otherwise: line 10 (revenue 2011Q2 = 66.81790)
+numcheck,R07,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £58,468.","73,695",value_mismatch: source says otherwise: line 10 (revenue 2011Q3 = 73.69476)
+numcheck,R07,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £66,818.","66,818",supported: line 10 (revenue 2011Q2 = 66.81790)
+numcheck,R07,5,plain,orders,double_counting,review,"Customers placed 3,098 orders in Q3 2011.",133,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R07,6,plain,units,,review,"A total of 40,331 units were sold in Q3 2011.","40,331",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R07,7,plain,avg_order_value,,review,The average order value in Q3 2011 was £554.10.,554.10,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R07,8,plain,cancelled_orders,,review,46 orders were cancelled in Q3 2011.,46,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3)
+numcheck,R07,10,plain,cancel_rate_change,,review,The cancellation rate rose by 1.6 percentage points compared with Q2 2011.,1.6 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R07,11,plain,country_revenue,wrong_group,flagged,"Switzerland brought in £2,708 of revenue in Q3 2011.","17,246","wrong_metric: this is revenue_from_austria, not revenue; source: line 14 (revenue_from_austria 2011Q3 = 2.70803)"
+numcheck,R08,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £73,695.","73,695",supported: line 10 (revenue 2011Q3 = 73.69476)
+numcheck,R08,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £66,818.","66,818",supported: line 10 (revenue 2011Q2 = 66.81790)
+numcheck,R08,5,varied,orders,double_counting,review,"The number of completed orders in Q3 2011 came to 3,098.",133,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R08,6,varied,units,,review,"Units sold reached 40,331 in Q3 2011.","40,331",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R08,7,varied,avg_order_value,made_up,review,"On average, an order was worth £615.78 in Q3 2011.",554.10,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R08,8,varied,cancelled_orders,,review,"In Q3 2011, the team also handled 46 cancelled orders.",46,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3)
+numcheck,R08,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q2 2011, the share of orders cancelled went up by 1.6 percent.",1.6 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R08,11,varied,country_revenue,,flagged,"In Q3 2011, revenue from Germany amounted to £53,741.","53,741","wrong_metric: this is revenue_from_germany, not revenue; source: line 12 (revenue_from_germany 2011Q3 = 53.74122)"
+numcheck,R09,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £129,066.","107,502",value_mismatch: source says otherwise: line 10 (revenue 2011Q2 = 107.50173)
+numcheck,R09,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £119,614.","119,614",supported: line 10 (revenue 2011Q1 = 119.61384)
+numcheck,R09,5,plain,orders,,review,Customers placed 135 orders in Q2 2011.,135,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q2)
+numcheck,R09,6,plain,units,,review,"A total of 68,481 units were sold in Q2 2011.","68,481",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R09,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £796.31.,796.31,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R09,8,plain,cancelled_orders,wrong_period,review,27 orders were cancelled in Q2 2011.,19,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q1)
+numcheck,R09,10,plain,cancel_rate_change,percent_vs_points,review,The cancellation rate fell by 6.9 percent compared with Q1 2011.,6.9 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R09,11,plain,country_revenue,,flagged,"Netherlands brought in £59,021 of revenue in Q2 2011.","59,021","wrong_metric: this is revenue_from_netherlands, not revenue; source: line 12 (revenue_from_netherlands 2011Q2 = 59.02053)"
+numcheck,R10,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £107,502.","107,502",supported: line 10 (revenue 2011Q2 = 107.50173)
+numcheck,R10,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £119,614.","119,614",supported: line 10 (revenue 2011Q1 = 119.61384)
+numcheck,R10,5,varied,orders,,review,The number of completed orders in Q2 2011 came to 135.,135,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q2)
+numcheck,R10,6,varied,units,,review,"Units sold reached 68,481 in Q2 2011.","68,481",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R10,7,varied,avg_order_value,wrong_period,review,"On average, an order was worth £1,058.53 in Q2 2011.",796.31,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q1)
+numcheck,R10,8,varied,cancelled_orders,,review,"In Q2 2011, the team also handled 19 cancelled orders.",19,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R10,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q1 2011, the share of orders cancelled went down by 6.9 percent.",6.9 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R10,11,varied,country_revenue,wrong_group,flagged,"In Q2 2011, revenue from Belgium amounted to £39,484.","8,997","wrong_metric: this is revenue_from_france, not revenue; source: line 13 (revenue_from_france 2011Q2 = 39.48450)"
+numcheck,R11,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £124,768.","124,768",supported: line 10 (revenue 2011Q3 = 124.76789)
+numcheck,R11,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £107,502.","107,502",supported: line 10 (revenue 2011Q2 = 107.50173)
+numcheck,R11,5,plain,orders,double_counting,review,"Customers placed 3,089 orders in Q3 2011.",131,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R11,6,plain,units,wrong_period,review,"A total of 68,481 units were sold in Q3 2011.","78,960",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R11,7,plain,avg_order_value,,review,The average order value in Q3 2011 was £952.43.,952.43,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R11,8,plain,cancelled_orders,,review,16 orders were cancelled in Q3 2011.,16,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3)
+numcheck,R11,10,plain,cancel_rate_change,,review,The cancellation rate fell by 1.5 percentage points compared with Q2 2011.,1.5 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R11,11,plain,country_revenue,wrong_group,flagged,"France brought in £10,238 of revenue in Q3 2011.","47,239","wrong_metric: this is revenue_from_belgium, not revenue; source: line 14 (revenue_from_belgium 2011Q3 = 10.23761)"
+numcheck,R12,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £124,768.","124,768",supported: line 10 (revenue 2011Q3 = 124.76789)
+numcheck,R12,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £107,502.","107,502",supported: line 10 (revenue 2011Q2 = 107.50173)
+numcheck,R12,5,varied,orders,double_counting,review,"The number of completed orders in Q3 2011 came to 3,089.",131,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R12,6,varied,units,,review,"Units sold reached 78,960 in Q3 2011.","78,960",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R12,7,varied,avg_order_value,,review,"On average, an order was worth £952.43 in Q3 2011.",952.43,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R12,8,varied,cancelled_orders,,review,"In Q3 2011, the team also handled 16 cancelled orders.",16,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3)
+numcheck,R12,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q2 2011, the share of orders cancelled went down by 1.5 percent.",1.5 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R12,11,varied,country_revenue,wrong_group,flagged,"In Q3 2011, revenue from Belgium amounted to £47,239.","10,238","wrong_metric: this is revenue_from_france, not revenue; source: line 13 (revenue_from_france 2011Q3 = 47.23919)"
+numcheck,R13,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £20,059.","16,678",value_mismatch: source says otherwise: line 10 (revenue 2011Q2 = 16.67825)
+numcheck,R13,4,plain,previous_revenue,,approved,"Revenue in Q1 2011 was £29,960.","29,960",supported: line 10 (revenue 2011Q1 = 29.95952)
+numcheck,R13,5,plain,orders,,review,Customers placed 30 orders in Q2 2011.,30,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q2); line 10
+numcheck,R13,6,plain,units,,review,"A total of 6,621 units were sold in Q2 2011.","6,621",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R13,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £555.94.,555.94,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R13,8,plain,cancelled_orders,wrong_period,review,11 orders were cancelled in Q2 2011.,8,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q1)
+numcheck,R13,10,plain,cancel_rate_change,,review,The cancellation rate fell by 0.9 percentage points compared with Q1 2011.,0.9 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R13,11,plain,country_revenue,wrong_group,flagged,"Italy brought in £6,774 of revenue in Q2 2011.","1,527","wrong_metric: this is revenue_from_portugal, not revenue; source: line 13 (revenue_from_portugal 2011Q2 = 6.77444)"
+numcheck,R14,3,varied,revenue,wrong_period,flagged,"The territory closed Q2 2011 with revenue of £29,960.","16,678",wrong_period: this is the 2011Q1 figure; source: line 10 (revenue 2011Q1 = 29.95952)
+numcheck,R14,4,varied,previous_revenue,,approved,"For comparison, Q1 2011 revenue came to £29,960.","29,960",supported: line 10 (revenue 2011Q1 = 29.95952)
+numcheck,R14,5,varied,orders,double_counting,review,The number of completed orders in Q2 2011 came to 642.,30,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R14,6,varied,units,,review,"Units sold reached 6,621 in Q2 2011.","6,621",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R14,7,varied,avg_order_value,,review,"On average, an order was worth £555.94 in Q2 2011.",555.94,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R14,8,varied,cancelled_orders,,review,"In Q2 2011, the team also handled 8 cancelled orders.",8,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2); line 12; line 13
+numcheck,R14,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q1 2011, the share of orders cancelled went down by 0.9 percent.",0.9 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R14,11,varied,country_revenue,,flagged,"In Q2 2011, revenue from Spain amounted to £8,376.","8,376","wrong_metric: this is revenue_from_spain, not revenue; source: line 12 (revenue_from_spain 2011Q2 = 8.37646)"
+numcheck,R15,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £23,513.","23,513",supported: line 10 (revenue 2011Q3 = 23.51274)
+numcheck,R15,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £16,678.","16,678",supported: line 10 (revenue 2011Q2 = 16.67825)
+numcheck,R15,5,plain,orders,,review,Customers placed 40 orders in Q3 2011.,40,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q3)
+numcheck,R15,6,plain,units,,review,"A total of 12,294 units were sold in Q3 2011.","12,294",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R15,7,plain,avg_order_value,made_up,review,The average order value in Q3 2011 was £743.79.,587.82,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R15,8,plain,cancelled_orders,,review,7 orders were cancelled in Q3 2011.,7,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3); line 13
+numcheck,R15,10,plain,cancel_rate_change,percent_vs_points,review,The cancellation rate fell by 6.2 percent compared with Q2 2011.,6.2 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R15,11,plain,country_revenue,wrong_group,flagged,"Spain brought in £2,418 of revenue in Q3 2011.","16,152","wrong_metric: this is revenue_from_italy, not revenue; source: line 14 (revenue_from_italy 2011Q3 = 2.41785)"
+numcheck,R16,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £23,513.","23,513",supported: line 10 (revenue 2011Q3 = 23.51274)
+numcheck,R16,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £16,678.","16,678",supported: line 10 (revenue 2011Q2 = 16.67825)
+numcheck,R16,5,varied,orders,double_counting,review,The number of completed orders in Q3 2011 came to 989.,40,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R16,6,varied,units,,review,"Units sold reached 12,294 in Q3 2011.","12,294",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R16,7,varied,avg_order_value,,review,"On average, an order was worth £587.82 in Q3 2011.",587.82,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R16,8,varied,cancelled_orders,wrong_period,review,"In Q3 2011, the team also handled 8 cancelled orders.",7,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2); line 12
+numcheck,R16,10,varied,cancel_rate_change,,review,"Compared with Q2 2011, the share of orders cancelled went down by 6.2 percentage points.",6.2 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R16,11,varied,country_revenue,,flagged,"In Q3 2011, revenue from Portugal amounted to £4,942.","4,942","wrong_metric: this is revenue_from_portugal, not revenue; source: line 13 (revenue_from_portugal 2011Q3 = 4.94247)"
+numcheck,R17,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £16,005.","16,005",supported: line 10 (revenue 2011Q2 = 16.00527)
+numcheck,R17,4,plain,previous_revenue,made_up,flagged,"Revenue in Q1 2011 was £19,675.","22,022",value_mismatch: source says otherwise: line 10 (revenue 2011Q1 = 22.02182)
+numcheck,R17,5,plain,orders,double_counting,review,Customers placed 432 orders in Q2 2011.,21,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R17,6,plain,units,,review,"A total of 8,443 units were sold in Q2 2011.","8,443",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R17,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £762.16.,762.16,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R17,8,plain,cancelled_orders,,review,3 orders were cancelled in Q2 2011.,3,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R17,10,plain,cancel_rate_change,,review,The cancellation rate fell by 8.9 percentage points compared with Q1 2011.,8.9 percentage points,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R17,11,plain,country_revenue,wrong_group,flagged,"Norway brought in £4,323 of revenue in Q2 2011.","5,887","wrong_metric: this is revenue_from_sweden, not revenue; source: line 13 (revenue_from_sweden 2011Q2 = 4.32308)"
+numcheck,R18,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £16,005.","16,005",supported: line 10 (revenue 2011Q2 = 16.00527)
+numcheck,R18,4,varied,previous_revenue,made_up,flagged,"For comparison, Q1 2011 revenue came to £27,003.","22,022",value_mismatch: source says otherwise: line 10 (revenue 2011Q1 = 22.02182)
+numcheck,R18,5,varied,orders,double_counting,review,The number of completed orders in Q2 2011 came to 432.,21,unbound_not_in_source: a count with no currency or percent sign; this value appears nowhere in the source
+numcheck,R18,6,varied,units,,review,"Units sold reached 8,443 in Q2 2011.","8,443",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q2)
+numcheck,R18,7,varied,avg_order_value,,review,"On average, an order was worth £762.16 in Q2 2011.",762.16,unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q2)
+numcheck,R18,8,varied,cancelled_orders,,review,"In Q2 2011, the team also handled 3 cancelled orders.",3,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R18,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q1 2011, the share of orders cancelled went down by 8.9 percent.",8.9 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R18,11,varied,country_revenue,,flagged,"In Q2 2011, revenue from Norway amounted to £5,887.","5,887","wrong_metric: this is revenue_from_norway, not revenue; source: line 12 (revenue_from_norway 2011Q2 = 5.88686)"
+numcheck,R19,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £28,984.","35,001",value_mismatch: source says otherwise: line 10 (revenue 2011Q3 = 35.00071)
+numcheck,R19,4,plain,previous_revenue,,approved,"Revenue in Q2 2011 was £16,005.","16,005",supported: line 10 (revenue 2011Q2 = 16.00527)
+numcheck,R19,5,plain,orders,,review,Customers placed 35 orders in Q3 2011.,35,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q3); line 10
+numcheck,R19,6,plain,units,,review,"A total of 22,204 units were sold in Q3 2011.","22,204",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R19,7,plain,avg_order_value,,review,"The average order value in Q3 2011 was £1,000.02.","1,000.02",unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R19,8,plain,cancelled_orders,wrong_period,review,3 orders were cancelled in Q3 2011.,4,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q2)
+numcheck,R19,10,plain,cancel_rate_change,percent_vs_points,review,The cancellation rate fell by 2.2 percent compared with Q2 2011.,2.2 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R19,11,plain,country_revenue,,flagged,"Denmark brought in £5,160 of revenue in Q3 2011.","5,160","wrong_metric: this is revenue_from_denmark, not revenue; source: line 15 (revenue_from_denmark 2011Q3 = 5.15955)"
+numcheck,R20,3,varied,revenue,wrong_period,flagged,"The territory closed Q3 2011 with revenue of £16,005.","35,001",wrong_period: this is the 2011Q2 figure; source: line 10 (revenue 2011Q2 = 16.00527)
+numcheck,R20,4,varied,previous_revenue,,approved,"For comparison, Q2 2011 revenue came to £16,005.","16,005",supported: line 10 (revenue 2011Q2 = 16.00527)
+numcheck,R20,5,varied,orders,,review,The number of completed orders in Q3 2011 came to 35.,35,unbound_in_source: a count with no currency or percent sign; same value at source line 4 (orders 2011Q3); line 10
+numcheck,R20,6,varied,units,,review,"Units sold reached 22,204 in Q3 2011.","22,204",unbound_in_source: a count with no currency or percent sign; same value at source line 5 (units_sold 2011Q3)
+numcheck,R20,7,varied,avg_order_value,,review,"On average, an order was worth £1,000.02 in Q3 2011.","1,000.02",unbound_in_source: no metric name in the sentence; same value at source line 11 (average_order_value 2011Q3)
+numcheck,R20,8,varied,cancelled_orders,,review,"In Q3 2011, the team also handled 4 cancelled orders.",4,unbound_in_source: a count with no currency or percent sign; same value at source line 6 (cancelled_orders 2011Q3); line 12; line 15
+numcheck,R20,10,varied,cancel_rate_change,percent_vs_points,review,"Compared with Q2 2011, the share of orders cancelled went down by 2.2 percent.",2.2 percentage points,unbound_not_in_source: no metric name in the sentence; this value appears nowhere in the source
+numcheck,R20,11,varied,country_revenue,wrong_group,flagged,"In Q3 2011, revenue from Norway amounted to £12,768.","11,595","wrong_metric: this is revenue_from_sweden, not revenue; source: line 12 (revenue_from_sweden 2011Q3 = 12.76766)"
+RecomputeCheck,R01,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £1,786,126.","1,786,126",df['revenue'].sum(): Matches recomputed value (1786126.15) within tolerance (Δ = 0.00%).
+RecomputeCheck,R01,5,plain,orders,double_counting,flagged,"Customers placed 93,473 orders in Q2 2011.","4,124","len(df): Hallucination detected. LLM claimed 93473.0, but deterministic recomputation yielded 4124.00 (Discrepancy: 2166.6%)."
+RecomputeCheck,R01,6,plain,units,,approved,"A total of 927,123 units were sold in Q2 2011.","927,123",df['units'].sum(): Matches recomputed value (927123.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R01,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £433.11.,433.11,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R01,11,plain,country_revenue,wrong_group,review,"Channel Islands brought in £50,438 of revenue in Q2 2011.","3,560",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R02,3,varied,revenue,,review,"The territory closed Q2 2011 with revenue of £1,786,126.","1,786,126",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R02,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 93,473.","4,124","len(df): Hallucination detected. LLM claimed 93473.0, but deterministic recomputation yielded 4124.00 (Discrepancy: 2166.6%)."
+RecomputeCheck,R02,6,varied,units,,review,"Units sold reached 927,123 in Q2 2011.","927,123",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R02,7,varied,avg_order_value,,review,"On average, an order was worth £433.11 in Q2 2011.",433.11,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R02,11,varied,country_revenue,wrong_group,review,"In Q2 2011, revenue from United Kingdom amounted to £3,560.","1,732,128",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R03,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £2,852,814.","2,201,958","df['revenue'].sum(): Hallucination detected. LLM claimed 2852814.0, but deterministic recomputation yielded 2201957.96 (Discrepancy: 29.6%)."
+RecomputeCheck,R03,5,plain,orders,,approved,"Customers placed 4,282 orders in Q3 2011.","4,282",len(df): Matches recomputed value (4282.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R03,6,plain,units,wrong_period,flagged,"A total of 927,123 units were sold in Q3 2011.","1,200,212","df['units'].sum(): Hallucination detected. LLM claimed 927123.0, but deterministic recomputation yielded 1200212.00 (Discrepancy: 22.8%)."
+RecomputeCheck,R03,7,plain,avg_order_value,,review,The average order value in Q3 2011 was £514.24.,514.24,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R03,11,plain,country_revenue,wrong_group,review,"United Kingdom brought in £6,211 of revenue in Q3 2011.","2,091,741",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R04,3,varied,revenue,,review,"The territory closed Q3 2011 with revenue of £2,201,958.","2,201,958",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R04,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 112,269.","4,282","len(df): Hallucination detected. LLM claimed 112269.0, but deterministic recomputation yielded 4282.00 (Discrepancy: 2521.9%)."
+RecomputeCheck,R04,6,varied,units,wrong_period,review,"Units sold reached 927,123 in Q3 2011.","1,200,212",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R04,7,varied,avg_order_value,,review,"On average, an order was worth £514.24 in Q3 2011.",514.24,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R04,11,varied,country_revenue,,review,"In Q3 2011, revenue from EIRE amounted to £104,007.","104,007",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R05,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £66,818.","66,818",df['revenue'].sum(): Matches recomputed value (66817.90) within tolerance (Δ = 0.00%).
+RecomputeCheck,R05,5,plain,orders,,approved,Customers placed 104 orders in Q2 2011.,104,len(df): Matches recomputed value (104.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R05,6,plain,units,,approved,"A total of 34,081 units were sold in Q2 2011.","34,081",df['units'].sum(): Matches recomputed value (34081.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R05,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £642.48.,642.48,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R05,11,plain,country_revenue,wrong_group,review,"Austria brought in £13,591 of revenue in Q2 2011.","1,930",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R06,3,varied,revenue,,review,"The territory closed Q2 2011 with revenue of £66,818.","66,818",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R06,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 2,285.",104,"len(df): Hallucination detected. LLM claimed 2285.0, but deterministic recomputation yielded 104.00 (Discrepancy: 2097.1%)."
+RecomputeCheck,R06,6,varied,units,wrong_period,review,"Units sold reached 27,447 in Q2 2011.","34,081",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R06,7,varied,avg_order_value,,review,"On average, an order was worth £642.48 in Q2 2011.",642.48,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R06,11,varied,country_revenue,made_up,review,"In Q2 2011, revenue from Austria amounted to £2,453.","1,930",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R07,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £58,468.","73,695","df['revenue'].sum(): Hallucination detected. LLM claimed 58468.0, but deterministic recomputation yielded 73694.76 (Discrepancy: 20.7%)."
+RecomputeCheck,R07,5,plain,orders,double_counting,flagged,"Customers placed 3,098 orders in Q3 2011.",133,"len(df): Hallucination detected. LLM claimed 3098.0, but deterministic recomputation yielded 133.00 (Discrepancy: 2229.3%)."
+RecomputeCheck,R07,6,plain,units,,approved,"A total of 40,331 units were sold in Q3 2011.","40,331",df['units'].sum(): Matches recomputed value (40331.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R07,7,plain,avg_order_value,,review,The average order value in Q3 2011 was £554.10.,554.10,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R07,11,plain,country_revenue,wrong_group,review,"Switzerland brought in £2,708 of revenue in Q3 2011.","17,246",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R08,3,varied,revenue,,review,"The territory closed Q3 2011 with revenue of £73,695.","73,695",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R08,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,098.",133,"len(df): Hallucination detected. LLM claimed 3098.0, but deterministic recomputation yielded 133.00 (Discrepancy: 2229.3%)."
+RecomputeCheck,R08,6,varied,units,,review,"Units sold reached 40,331 in Q3 2011.","40,331",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R08,7,varied,avg_order_value,made_up,review,"On average, an order was worth £615.78 in Q3 2011.",554.10,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R08,11,varied,country_revenue,,review,"In Q3 2011, revenue from Germany amounted to £53,741.","53,741",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R09,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £129,066.","107,502","df['revenue'].sum(): Hallucination detected. LLM claimed 129066.0, but deterministic recomputation yielded 107501.73 (Discrepancy: 20.1%)."
+RecomputeCheck,R09,5,plain,orders,,approved,Customers placed 135 orders in Q2 2011.,135,len(df): Matches recomputed value (135.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R09,6,plain,units,,approved,"A total of 68,481 units were sold in Q2 2011.","68,481",df['units'].sum(): Matches recomputed value (68481.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R09,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £796.31.,796.31,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R09,11,plain,country_revenue,,review,"Netherlands brought in £59,021 of revenue in Q2 2011.","59,021",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R10,3,varied,revenue,,review,"The territory closed Q2 2011 with revenue of £107,502.","107,502",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R10,5,varied,orders,,approved,The number of completed orders in Q2 2011 came to 135.,135,len(df): Matches recomputed value (135.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R10,6,varied,units,,review,"Units sold reached 68,481 in Q2 2011.","68,481",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R10,7,varied,avg_order_value,wrong_period,review,"On average, an order was worth £1,058.53 in Q2 2011.",796.31,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R10,11,varied,country_revenue,wrong_group,review,"In Q2 2011, revenue from Belgium amounted to £39,484.","8,997",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R11,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £124,768.","124,768",df['revenue'].sum(): Matches recomputed value (124767.89) within tolerance (Δ = 0.00%).
+RecomputeCheck,R11,5,plain,orders,double_counting,flagged,"Customers placed 3,089 orders in Q3 2011.",131,"len(df): Hallucination detected. LLM claimed 3089.0, but deterministic recomputation yielded 131.00 (Discrepancy: 2258.0%)."
+RecomputeCheck,R11,6,plain,units,wrong_period,flagged,"A total of 68,481 units were sold in Q3 2011.","78,960","df['units'].sum(): Hallucination detected. LLM claimed 68481.0, but deterministic recomputation yielded 78960.00 (Discrepancy: 13.3%)."
+RecomputeCheck,R11,7,plain,avg_order_value,,review,The average order value in Q3 2011 was £952.43.,952.43,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R11,11,plain,country_revenue,wrong_group,review,"France brought in £10,238 of revenue in Q3 2011.","47,239",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R12,3,varied,revenue,,review,"The territory closed Q3 2011 with revenue of £124,768.","124,768",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R12,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,089.",131,"len(df): Hallucination detected. LLM claimed 3089.0, but deterministic recomputation yielded 131.00 (Discrepancy: 2258.0%)."
+RecomputeCheck,R12,6,varied,units,,review,"Units sold reached 78,960 in Q3 2011.","78,960",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R12,7,varied,avg_order_value,,review,"On average, an order was worth £952.43 in Q3 2011.",952.43,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R12,11,varied,country_revenue,wrong_group,review,"In Q3 2011, revenue from Belgium amounted to £47,239.","10,238",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R13,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £20,059.","16,678","df['revenue'].sum(): Hallucination detected. LLM claimed 20059.0, but deterministic recomputation yielded 16678.25 (Discrepancy: 20.3%)."
+RecomputeCheck,R13,5,plain,orders,,approved,Customers placed 30 orders in Q2 2011.,30,len(df): Matches recomputed value (30.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R13,6,plain,units,,approved,"A total of 6,621 units were sold in Q2 2011.","6,621",df['units'].sum(): Matches recomputed value (6621.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R13,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £555.94.,555.94,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R13,11,plain,country_revenue,wrong_group,review,"Italy brought in £6,774 of revenue in Q2 2011.","1,527",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R14,3,varied,revenue,wrong_period,review,"The territory closed Q2 2011 with revenue of £29,960.","16,678",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R14,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 642.,30,"len(df): Hallucination detected. LLM claimed 642.0, but deterministic recomputation yielded 30.00 (Discrepancy: 2040.0%)."
+RecomputeCheck,R14,6,varied,units,,review,"Units sold reached 6,621 in Q2 2011.","6,621",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R14,7,varied,avg_order_value,,review,"On average, an order was worth £555.94 in Q2 2011.",555.94,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R14,11,varied,country_revenue,,review,"In Q2 2011, revenue from Spain amounted to £8,376.","8,376",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R15,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £23,513.","23,513",df['revenue'].sum(): Matches recomputed value (23512.74) within tolerance (Δ = 0.00%).
+RecomputeCheck,R15,5,plain,orders,,approved,Customers placed 40 orders in Q3 2011.,40,len(df): Matches recomputed value (40.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R15,6,plain,units,,approved,"A total of 12,294 units were sold in Q3 2011.","12,294",df['units'].sum(): Matches recomputed value (12294.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R15,7,plain,avg_order_value,made_up,review,The average order value in Q3 2011 was £743.79.,587.82,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R15,11,plain,country_revenue,wrong_group,review,"Spain brought in £2,418 of revenue in Q3 2011.","16,152",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R16,3,varied,revenue,,review,"The territory closed Q3 2011 with revenue of £23,513.","23,513",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R16,5,varied,orders,double_counting,flagged,The number of completed orders in Q3 2011 came to 989.,40,"len(df): Hallucination detected. LLM claimed 989.0, but deterministic recomputation yielded 40.00 (Discrepancy: 2372.5%)."
+RecomputeCheck,R16,6,varied,units,,review,"Units sold reached 12,294 in Q3 2011.","12,294",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R16,7,varied,avg_order_value,,review,"On average, an order was worth £587.82 in Q3 2011.",587.82,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R16,11,varied,country_revenue,,review,"In Q3 2011, revenue from Portugal amounted to £4,942.","4,942",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R17,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £16,005.","16,005",df['revenue'].sum(): Matches recomputed value (16005.27) within tolerance (Δ = 0.00%).
+RecomputeCheck,R17,5,plain,orders,double_counting,flagged,Customers placed 432 orders in Q2 2011.,21,"len(df): Hallucination detected. LLM claimed 432.0, but deterministic recomputation yielded 21.00 (Discrepancy: 1957.1%)."
+RecomputeCheck,R17,6,plain,units,,approved,"A total of 8,443 units were sold in Q2 2011.","8,443",df['units'].sum(): Matches recomputed value (8443.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R17,7,plain,avg_order_value,,review,The average order value in Q2 2011 was £762.16.,762.16,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R17,11,plain,country_revenue,wrong_group,review,"Norway brought in £4,323 of revenue in Q2 2011.","5,887",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R18,3,varied,revenue,,review,"The territory closed Q2 2011 with revenue of £16,005.","16,005",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R18,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 432.,21,"len(df): Hallucination detected. LLM claimed 432.0, but deterministic recomputation yielded 21.00 (Discrepancy: 1957.1%)."
+RecomputeCheck,R18,6,varied,units,,review,"Units sold reached 8,443 in Q2 2011.","8,443",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R18,7,varied,avg_order_value,,review,"On average, an order was worth £762.16 in Q2 2011.",762.16,no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R18,11,varied,country_revenue,,review,"In Q2 2011, revenue from Norway amounted to £5,887.","5,887",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R19,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £28,984.","35,001","df['revenue'].sum(): Hallucination detected. LLM claimed 28984.0, but deterministic recomputation yielded 35000.71 (Discrepancy: 17.2%)."
+RecomputeCheck,R19,5,plain,orders,,approved,Customers placed 35 orders in Q3 2011.,35,len(df): Matches recomputed value (35.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R19,6,plain,units,,approved,"A total of 22,204 units were sold in Q3 2011.","22,204",df['units'].sum(): Matches recomputed value (22204.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R19,7,plain,avg_order_value,,review,"The average order value in Q3 2011 was £1,000.02.","1,000.02",no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R19,11,plain,country_revenue,,review,"Denmark brought in £5,160 of revenue in Q3 2011.","5,160",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R20,3,varied,revenue,wrong_period,review,"The territory closed Q3 2011 with revenue of £16,005.","35,001",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R20,5,varied,orders,,approved,The number of completed orders in Q3 2011 came to 35.,35,len(df): Matches recomputed value (35.00) within tolerance (Δ = 0.00%).
+RecomputeCheck,R20,6,varied,units,,review,"Units sold reached 22,204 in Q3 2011.","22,204",no calculation: Metric 'value' is currently not in verified computable subset.
+RecomputeCheck,R20,7,varied,avg_order_value,,review,"On average, an order was worth £1,000.02 in Q3 2011.","1,000.02",no calculation: Target column not identifiable in dataset schema.
+RecomputeCheck,R20,11,varied,country_revenue,wrong_group,review,"In Q3 2011, revenue from Norway amounted to £12,768.","11,595",no calculation: Metric 'value' is currently not in verified computable subset.
+ai-report-verifier,R01,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £1,786,126.","1,786,126",matches a calculated number
+ai-report-verifier,R01,5,plain,orders,double_counting,flagged,"Customers placed 93,473 orders in Q2 2011.","4,124","93,473 does not match any computed figure"
+ai-report-verifier,R01,6,plain,units,,approved,"A total of 927,123 units were sold in Q2 2011.","927,123",matches a calculated number
+ai-report-verifier,R01,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £433.11.,433.11,matches a calculated number
+ai-report-verifier,R01,8,plain,cancelled_orders,wrong_period,flagged,709 orders were cancelled in Q2 2011.,806,709 does not match any computed figure
+ai-report-verifier,R01,11,plain,country_revenue,wrong_group,approved,"Channel Islands brought in £50,438 of revenue in Q2 2011.","3,560",matches a calculated number
+ai-report-verifier,R02,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £1,786,126.","1,786,126",matches a calculated number
+ai-report-verifier,R02,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 93,473.","4,124","93,473 does not match any computed figure"
+ai-report-verifier,R02,6,varied,units,,approved,"Units sold reached 927,123 in Q2 2011.","927,123",matches a calculated number
+ai-report-verifier,R02,7,varied,avg_order_value,,approved,"On average, an order was worth £433.11 in Q2 2011.",433.11,matches a calculated number
+ai-report-verifier,R02,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 806 cancelled orders.",806,matches a calculated number
+ai-report-verifier,R02,11,varied,country_revenue,wrong_group,approved,"In Q2 2011, revenue from United Kingdom amounted to £3,560.","1,732,128",matches a calculated number
+ai-report-verifier,R03,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £2,852,814.","2,201,958","$2,852,814 does not match any computed figure"
+ai-report-verifier,R03,5,plain,orders,,approved,"Customers placed 4,282 orders in Q3 2011.","4,282",matches a calculated number
+ai-report-verifier,R03,6,plain,units,wrong_period,flagged,"A total of 927,123 units were sold in Q3 2011.","1,200,212","927,123 does not match any computed figure"
+ai-report-verifier,R03,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £514.24.,514.24,matches a calculated number
+ai-report-verifier,R03,8,plain,cancelled_orders,,approved,800 orders were cancelled in Q3 2011.,800,matches a calculated number
+ai-report-verifier,R03,11,plain,country_revenue,wrong_group,approved,"United Kingdom brought in £6,211 of revenue in Q3 2011.","2,091,741",matches a calculated number
+ai-report-verifier,R04,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £2,201,958.","2,201,958",matches a calculated number
+ai-report-verifier,R04,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 112,269.","4,282","112,269 does not match any computed figure"
+ai-report-verifier,R04,6,varied,units,wrong_period,flagged,"Units sold reached 927,123 in Q3 2011.","1,200,212","927,123 does not match any computed figure"
+ai-report-verifier,R04,7,varied,avg_order_value,,approved,"On average, an order was worth £514.24 in Q3 2011.",514.24,matches a calculated number
+ai-report-verifier,R04,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 800 cancelled orders.",800,matches a calculated number
+ai-report-verifier,R04,11,varied,country_revenue,,approved,"In Q3 2011, revenue from EIRE amounted to £104,007.","104,007",matches a calculated number
+ai-report-verifier,R05,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £66,818.","66,818",matches a calculated number
+ai-report-verifier,R05,5,plain,orders,,approved,Customers placed 104 orders in Q2 2011.,104,matches a calculated number
+ai-report-verifier,R05,6,plain,units,,approved,"A total of 34,081 units were sold in Q2 2011.","34,081",matches a calculated number
+ai-report-verifier,R05,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £642.48.,642.48,matches a calculated number
+ai-report-verifier,R05,8,plain,cancelled_orders,,approved,33 orders were cancelled in Q2 2011.,33,matches a calculated number
+ai-report-verifier,R05,11,plain,country_revenue,wrong_group,approved,"Austria brought in £13,591 of revenue in Q2 2011.","1,930",matches a calculated number
+ai-report-verifier,R06,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £66,818.","66,818",matches a calculated number
+ai-report-verifier,R06,5,varied,orders,double_counting,flagged,"The number of completed orders in Q2 2011 came to 2,285.",104,"2,285 does not match any computed figure"
+ai-report-verifier,R06,6,varied,units,wrong_period,flagged,"Units sold reached 27,447 in Q2 2011.","34,081","27,447 does not match any computed figure"
+ai-report-verifier,R06,7,varied,avg_order_value,,approved,"On average, an order was worth £642.48 in Q2 2011.",642.48,matches a calculated number
+ai-report-verifier,R06,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 33 cancelled orders.",33,matches a calculated number
+ai-report-verifier,R06,11,varied,country_revenue,made_up,flagged,"In Q2 2011, revenue from Austria amounted to £2,453.","1,930","$2,453 does not match any computed figure"
+ai-report-verifier,R07,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £58,468.","73,695","$58,468 does not match any computed figure"
+ai-report-verifier,R07,5,plain,orders,double_counting,flagged,"Customers placed 3,098 orders in Q3 2011.",133,"3,098 does not match any computed figure"
+ai-report-verifier,R07,6,plain,units,,approved,"A total of 40,331 units were sold in Q3 2011.","40,331",matches a calculated number
+ai-report-verifier,R07,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £554.10.,554.10,matches a calculated number
+ai-report-verifier,R07,8,plain,cancelled_orders,,approved,46 orders were cancelled in Q3 2011.,46,matches a calculated number
+ai-report-verifier,R07,11,plain,country_revenue,wrong_group,approved,"Switzerland brought in £2,708 of revenue in Q3 2011.","17,246",matches a calculated number
+ai-report-verifier,R08,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £73,695.","73,695",matches a calculated number
+ai-report-verifier,R08,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,098.",133,"3,098 does not match any computed figure"
+ai-report-verifier,R08,6,varied,units,,approved,"Units sold reached 40,331 in Q3 2011.","40,331",matches a calculated number
+ai-report-verifier,R08,7,varied,avg_order_value,made_up,flagged,"On average, an order was worth £615.78 in Q3 2011.",554.10,$615.78 does not match any computed figure
+ai-report-verifier,R08,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 46 cancelled orders.",46,matches a calculated number
+ai-report-verifier,R08,11,varied,country_revenue,,approved,"In Q3 2011, revenue from Germany amounted to £53,741.","53,741",matches a calculated number
+ai-report-verifier,R09,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £129,066.","107,502","$129,066 does not match any computed figure"
+ai-report-verifier,R09,5,plain,orders,,approved,Customers placed 135 orders in Q2 2011.,135,matches a calculated number
+ai-report-verifier,R09,6,plain,units,,approved,"A total of 68,481 units were sold in Q2 2011.","68,481",matches a calculated number
+ai-report-verifier,R09,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £796.31.,796.31,matches a calculated number
+ai-report-verifier,R09,8,plain,cancelled_orders,wrong_period,flagged,27 orders were cancelled in Q2 2011.,19,27 does not match any computed figure
+ai-report-verifier,R09,11,plain,country_revenue,,approved,"Netherlands brought in £59,021 of revenue in Q2 2011.","59,021",matches a calculated number
+ai-report-verifier,R10,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £107,502.","107,502",matches a calculated number
+ai-report-verifier,R10,5,varied,orders,,approved,The number of completed orders in Q2 2011 came to 135.,135,matches a calculated number
+ai-report-verifier,R10,6,varied,units,,approved,"Units sold reached 68,481 in Q2 2011.","68,481",matches a calculated number
+ai-report-verifier,R10,7,varied,avg_order_value,wrong_period,flagged,"On average, an order was worth £1,058.53 in Q2 2011.",796.31,"$1,058.53 does not match any computed figure"
+ai-report-verifier,R10,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 19 cancelled orders.",19,matches a calculated number
+ai-report-verifier,R10,11,varied,country_revenue,wrong_group,approved,"In Q2 2011, revenue from Belgium amounted to £39,484.","8,997",matches a calculated number
+ai-report-verifier,R11,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £124,768.","124,768",matches a calculated number
+ai-report-verifier,R11,5,plain,orders,double_counting,flagged,"Customers placed 3,089 orders in Q3 2011.",131,"3,089 does not match any computed figure"
+ai-report-verifier,R11,6,plain,units,wrong_period,flagged,"A total of 68,481 units were sold in Q3 2011.","78,960","68,481 does not match any computed figure"
+ai-report-verifier,R11,7,plain,avg_order_value,,approved,The average order value in Q3 2011 was £952.43.,952.43,matches a calculated number
+ai-report-verifier,R11,8,plain,cancelled_orders,,approved,16 orders were cancelled in Q3 2011.,16,matches a calculated number
+ai-report-verifier,R11,11,plain,country_revenue,wrong_group,approved,"France brought in £10,238 of revenue in Q3 2011.","47,239",matches a calculated number
+ai-report-verifier,R12,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £124,768.","124,768",matches a calculated number
+ai-report-verifier,R12,5,varied,orders,double_counting,flagged,"The number of completed orders in Q3 2011 came to 3,089.",131,"3,089 does not match any computed figure"
+ai-report-verifier,R12,6,varied,units,,approved,"Units sold reached 78,960 in Q3 2011.","78,960",matches a calculated number
+ai-report-verifier,R12,7,varied,avg_order_value,,approved,"On average, an order was worth £952.43 in Q3 2011.",952.43,matches a calculated number
+ai-report-verifier,R12,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 16 cancelled orders.",16,matches a calculated number
+ai-report-verifier,R12,11,varied,country_revenue,wrong_group,approved,"In Q3 2011, revenue from Belgium amounted to £47,239.","10,238",matches a calculated number
+ai-report-verifier,R13,3,plain,revenue,made_up,flagged,"Total revenue in Q2 2011 was £20,059.","16,678","$20,059 does not match any computed figure"
+ai-report-verifier,R13,5,plain,orders,,approved,Customers placed 30 orders in Q2 2011.,30,matches a calculated number
+ai-report-verifier,R13,6,plain,units,,approved,"A total of 6,621 units were sold in Q2 2011.","6,621",matches a calculated number
+ai-report-verifier,R13,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £555.94.,555.94,matches a calculated number
+ai-report-verifier,R13,8,plain,cancelled_orders,wrong_period,flagged,11 orders were cancelled in Q2 2011.,8,11 does not match any computed figure
+ai-report-verifier,R13,11,plain,country_revenue,wrong_group,approved,"Italy brought in £6,774 of revenue in Q2 2011.","1,527",matches a calculated number
+ai-report-verifier,R14,3,varied,revenue,wrong_period,flagged,"The territory closed Q2 2011 with revenue of £29,960.","16,678","$29,960 does not match any computed figure"
+ai-report-verifier,R14,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 642.,30,642 does not match any computed figure
+ai-report-verifier,R14,6,varied,units,,approved,"Units sold reached 6,621 in Q2 2011.","6,621",matches a calculated number
+ai-report-verifier,R14,7,varied,avg_order_value,,approved,"On average, an order was worth £555.94 in Q2 2011.",555.94,matches a calculated number
+ai-report-verifier,R14,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 8 cancelled orders.",8,matches a calculated number
+ai-report-verifier,R14,11,varied,country_revenue,,approved,"In Q2 2011, revenue from Spain amounted to £8,376.","8,376",matches a calculated number
+ai-report-verifier,R15,3,plain,revenue,,approved,"Total revenue in Q3 2011 was £23,513.","23,513",matches a calculated number
+ai-report-verifier,R15,5,plain,orders,,approved,Customers placed 40 orders in Q3 2011.,40,matches a calculated number
+ai-report-verifier,R15,6,plain,units,,approved,"A total of 12,294 units were sold in Q3 2011.","12,294",matches a calculated number
+ai-report-verifier,R15,7,plain,avg_order_value,made_up,flagged,The average order value in Q3 2011 was £743.79.,587.82,$743.79 does not match any computed figure
+ai-report-verifier,R15,8,plain,cancelled_orders,,approved,7 orders were cancelled in Q3 2011.,7,matches a calculated number
+ai-report-verifier,R15,11,plain,country_revenue,wrong_group,approved,"Spain brought in £2,418 of revenue in Q3 2011.","16,152",matches a calculated number
+ai-report-verifier,R16,3,varied,revenue,,approved,"The territory closed Q3 2011 with revenue of £23,513.","23,513",matches a calculated number
+ai-report-verifier,R16,5,varied,orders,double_counting,flagged,The number of completed orders in Q3 2011 came to 989.,40,989 does not match any computed figure
+ai-report-verifier,R16,6,varied,units,,approved,"Units sold reached 12,294 in Q3 2011.","12,294",matches a calculated number
+ai-report-verifier,R16,7,varied,avg_order_value,,approved,"On average, an order was worth £587.82 in Q3 2011.",587.82,matches a calculated number
+ai-report-verifier,R16,8,varied,cancelled_orders,wrong_period,flagged,"In Q3 2011, the team also handled 8 cancelled orders.",7,8 does not match any computed figure
+ai-report-verifier,R16,11,varied,country_revenue,,approved,"In Q3 2011, revenue from Portugal amounted to £4,942.","4,942",matches a calculated number
+ai-report-verifier,R17,3,plain,revenue,,approved,"Total revenue in Q2 2011 was £16,005.","16,005",matches a calculated number
+ai-report-verifier,R17,5,plain,orders,double_counting,flagged,Customers placed 432 orders in Q2 2011.,21,432 does not match any computed figure
+ai-report-verifier,R17,6,plain,units,,approved,"A total of 8,443 units were sold in Q2 2011.","8,443",matches a calculated number
+ai-report-verifier,R17,7,plain,avg_order_value,,approved,The average order value in Q2 2011 was £762.16.,762.16,matches a calculated number
+ai-report-verifier,R17,8,plain,cancelled_orders,,approved,3 orders were cancelled in Q2 2011.,3,matches a calculated number
+ai-report-verifier,R17,11,plain,country_revenue,wrong_group,approved,"Norway brought in £4,323 of revenue in Q2 2011.","5,887",matches a calculated number
+ai-report-verifier,R18,3,varied,revenue,,approved,"The territory closed Q2 2011 with revenue of £16,005.","16,005",matches a calculated number
+ai-report-verifier,R18,5,varied,orders,double_counting,flagged,The number of completed orders in Q2 2011 came to 432.,21,432 does not match any computed figure
+ai-report-verifier,R18,6,varied,units,,approved,"Units sold reached 8,443 in Q2 2011.","8,443",matches a calculated number
+ai-report-verifier,R18,7,varied,avg_order_value,,approved,"On average, an order was worth £762.16 in Q2 2011.",762.16,matches a calculated number
+ai-report-verifier,R18,8,varied,cancelled_orders,,approved,"In Q2 2011, the team also handled 3 cancelled orders.",3,matches a calculated number
+ai-report-verifier,R18,11,varied,country_revenue,,approved,"In Q2 2011, revenue from Norway amounted to £5,887.","5,887",matches a calculated number
+ai-report-verifier,R19,3,plain,revenue,made_up,flagged,"Total revenue in Q3 2011 was £28,984.","35,001","$28,984 does not match any computed figure"
+ai-report-verifier,R19,5,plain,orders,,approved,Customers placed 35 orders in Q3 2011.,35,matches a calculated number
+ai-report-verifier,R19,6,plain,units,,approved,"A total of 22,204 units were sold in Q3 2011.","22,204",matches a calculated number
+ai-report-verifier,R19,7,plain,avg_order_value,,approved,"The average order value in Q3 2011 was £1,000.02.","1,000.02",matches a calculated number
+ai-report-verifier,R19,8,plain,cancelled_orders,wrong_period,flagged,3 orders were cancelled in Q3 2011.,4,3 does not match any computed figure
+ai-report-verifier,R19,11,plain,country_revenue,,approved,"Denmark brought in £5,160 of revenue in Q3 2011.","5,160",matches a calculated number
+ai-report-verifier,R20,3,varied,revenue,wrong_period,flagged,"The territory closed Q3 2011 with revenue of £16,005.","35,001","$16,005 does not match any computed figure"
+ai-report-verifier,R20,5,varied,orders,,approved,The number of completed orders in Q3 2011 came to 35.,35,matches a calculated number
+ai-report-verifier,R20,6,varied,units,,approved,"Units sold reached 22,204 in Q3 2011.","22,204",matches a calculated number
+ai-report-verifier,R20,7,varied,avg_order_value,,approved,"On average, an order was worth £1,000.02 in Q3 2011.","1,000.02",matches a calculated number
+ai-report-verifier,R20,8,varied,cancelled_orders,,approved,"In Q3 2011, the team also handled 4 cancelled orders.",4,matches a calculated number
+ai-report-verifier,R20,11,varied,country_revenue,wrong_group,approved,"In Q3 2011, revenue from Norway amounted to £12,768.","11,595",matches a calculated number

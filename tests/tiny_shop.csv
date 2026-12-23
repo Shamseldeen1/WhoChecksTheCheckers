@@ -1,0 +1,10 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+1001,A,MUG,10,4/1/2011 9:00,2.00,1,Germany
+1001,B,PLATE,5,4/1/2011 9:00,4.00,1,Germany
+1001,B,PLATE,5,4/1/2011 9:00,4.00,1,Germany
+1002,A,MUG,20,5/1/2011 9:00,2.00,2,Germany
+1003,A,MUG,5,6/1/2011 9:00,2.00,3,Austria
+C1004,A,MUG,-10,6/2/2011 9:00,2.00,1,Germany
+1005,C,FREE SAMPLE,1,6/3/2011 9:00,0.00,2,Germany
+A1006,X,ADJUST BAD DEBT,1,6/4/2011 9:00,500.00,2,Germany
+1007,A,MUG,100,7/1/2011 9:00,2.00,2,Germany

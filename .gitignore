@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+third_party/
+data/online_retail.csv
+data/report_verifier_input.csv
