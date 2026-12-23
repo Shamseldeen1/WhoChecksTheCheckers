@@ -5,6 +5,7 @@ from datetime import datetime
 
 import pytest
 
+from exam import step2_facts as facts
 from exam import step3_reports as reports
 from exam.config import DATA, MIN_GAP, MISTAKES, REPORTS, TERRITORIES
 
@@ -66,6 +67,16 @@ def test_every_true_number_is_confirmed_without_sql(key, recount):
             "country_revenue": by_country[(c.country, c.quarter)],
         }[c.metric]
         assert c.truth.split(" ")[0] == reports.write_number(c.metric, value), c.sentence
+
+
+def test_revenue_is_rounded_to_pennies():
+    """Without rounding, France in Q2 2011 was sometimes 39484.499999 and sometimes 39484.500001,
+    so one verdict changed between runs. See the comment in facts.sql."""
+    db = facts.build(RAW)
+    for table in ("territory_facts", "country_facts"):
+        for (revenue,) in db.execute(f"SELECT revenue FROM {table} WHERE revenue IS NOT NULL").fetchall():
+            assert revenue == round(revenue, 2), table
+    assert facts.country_revenue(db, "France and Benelux", "Q2 2011")["France"] == 39484.5
 
 
 def test_every_mistake_appears_equally_often(key):

@@ -36,7 +36,7 @@ examples they made themselves, so a buyer or a user cannot compare them.
 | R5 | give every tool input it can read | `exam/checkers/` | `test_adapters.py` |
 | R6 | never show a tool the answer key | only sentences are passed | code review |
 | R7 | grade a tool only on what it says it handles | `SCOPE` in each adapter | code review |
-| R8 | give the same result on every run | `SEED`, pinned versions | run it twice |
+| R8 | give the same result on every run | `SEED`, pinned versions, rounding in `facts.sql` | `test_revenue_is_rounded_to_pennies`, GitHub Actions |
 
 ## Out of scope for version 1
 

@@ -168,6 +168,13 @@ Look at numcheck and countries: it flagged 12 of 12 wrong sentences, and also 7 
 | `test_adapters.py` | Can each tool read what we give it? |
 | `test_scoring.py` | Does every verdict land in the right box? |
 
+**A second story to tell in interviews.** All 13 tests passed, but the baseline caught 24 mistakes in most runs
+and 25 in a few. We compared the two verdict files and found one changed sentence. It used France's revenue,
+which is exactly £39,484.50. Computers add decimals with tiny errors, and the database adds the rows
+in a different order each time. So the number was sometimes written 39,484 and sometimes 39,485.
+We now round revenue to pennies in `facts.sql`, and `test_revenue_is_rounded_to_pennies` protects the fix.
+The lesson: passing tests do not prove that a result is stable. Run it more than once.
+
 **Try it.** Break something on purpose. In `facts.sql`, delete the word `DISTINCT` and run
 `python -m pytest`. Read which tests fail and why. Then put it back.
 
