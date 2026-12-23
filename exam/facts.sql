@@ -34,14 +34,16 @@ JOIN territories t USING (country)
 GROUP BY ALL;
 
 -- 3) One row = one territory in one quarter.
+-- Why ROUND(..., 2)? Computers add decimals with tiny errors, and the error can change from run to run.
+-- France in Q2 2011 is exactly 39484.50, so it was sometimes written 39,484 and sometimes 39,485.
 CREATE OR REPLACE TABLE territory_facts AS
 SELECT
     territory,
     quarter,
-    SUM(value)      FILTER (NOT is_cancelled)                       AS revenue,
+    ROUND(SUM(value) FILTER (NOT is_cancelled), 2)                  AS revenue,
     COUNT(*)        FILTER (NOT is_cancelled)                       AS orders,
     SUM(units)      FILTER (NOT is_cancelled)                       AS units,
-    SUM(value)      FILTER (NOT is_cancelled)
+    ROUND(SUM(value) FILTER (NOT is_cancelled), 2)
         / COUNT(*)  FILTER (NOT is_cancelled)                       AS avg_order_value,
     COUNT(*)        FILTER (is_cancelled)                           AS cancelled_orders,
     100.0 * COUNT(*) FILTER (is_cancelled) / COUNT(*)               AS cancel_rate_pct,
@@ -52,6 +54,6 @@ GROUP BY ALL;
 -- 4) One row = one country in one quarter.
 CREATE OR REPLACE TABLE country_facts AS
 SELECT territory, country, quarter,
-       SUM(value) FILTER (NOT is_cancelled) AS revenue
+       ROUND(SUM(value) FILTER (NOT is_cancelled), 2) AS revenue
 FROM orders
 GROUP BY ALL;
